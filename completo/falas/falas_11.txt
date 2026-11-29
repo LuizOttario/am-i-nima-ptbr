@@ -1,500 +1,500 @@
-5500|YOU: Você afastou ela. Não, você me afastou.
-5501|YOU: Eu lembro, a única pessoa a quem eu sentia que podia recorrer era a Pearl.
-5502|YOU: Um ou dois meses antes de eu fugir, a Pearl me deu umas pílulas que ela tomava. Pra depressão.
-5503|MOM: Eu sabia! Aquela mulher plantou essas ideias na cabeça da Nima—
-5504|YOU: As pílulas ajudaram! Você não lembra que finalmente parou de me encontrar desmoronada, chorando o tempo todo, que eu finalmente consegui dar conta da agenda insana que você queria que eu tivesse?
-5505|YOU: Mas não durou. A Pearl decidiu que não podia mais me dar porque 'não cabia a ela'.
-5506|YOU: Ela me deixou me virar sozinha, sem nada, igualzinho você fez.
-5507|YOU: Eu voltei a me sentir um caco. Voltei a aguentar toda a sua merda sem ajuda nenhuma.
-5508|MOM: Eu não quero ouvir isso.
-5509|YOU: Foi por isso que eu fugi, eu não tinha mais opção. Não sobrou nada além de você.
-5510|MOM: O amor dela. A alegria dela. A maturidade dela. As memórias que compartilhamos. Ela era a filha perfeita.
-5511|MOM: Mas nada disso importa se você não é capaz nem do mínimo de humanidade.
-5512|MOM: O aspecto mais importante de ser a Nima é simplesmente ser uma boa pessoa. Ela tinha uma noção forte do que é certo e errado.
-5513|MOM: Mas, claramente, deve estar faltando essa parte do seu cérebro. Você age como se não tivesse consciência nenhuma.
-5514|Eu não acho que exista outra forma de explicar seus... comportamentos estranhos...
-5515|De algum jeito, você regrediu a uma fera.
-5516|Tudo em que você consegue pensar, tudo com que se importa, é comer...
-5517|Você só pensa em si mesma e nos seus desejos egoístas.
-5518|MOM: Você tentou comer o Whiskers...
-5519|MOM: Você queimou o Whiskers até a morte...
-5520|MOM: Como você pôde machucar aquele pobre rato...
-5521|MOM: Eu não criei a Nima pra agir assim.
-5522|MOM: Não, a Nima era diferente. Ela tinha um forte senso de justiça. Sempre queria fazer o que era justo. E isso significava ser gentil com tudo ao redor dela.
-5523|MOM: Eu sei que é clichê, mas ela realmente não fazia mal a uma mosca.
-5524|YOU: Por que você fica falando como se eu nem estivesse aqui?
-5525|É claro, ela só te enxerga como essa versão pura e ideal de você mesma, sem nenhuma aresta. Mas você sabe a verdade, você conhece as partes que a Nima tentava esconder.
-5526|YOU: Você não faz ideia de quem a 'Nima' era. Como faria? Tinha um monte de coisas que ela fazia e nunca contava pra ninguém.
-5527|MOM: A Nima não guardava segredos de mim.
-5528|YOU: Sério? Ela alguma vez te contou que fazia bullying com uma menina da equipe de natação? Ficou tão feio que a menina saiu da equipe.
-5529|MOM: O quê? Isso não é verdade.
-5530|YOU: O nome dela era Tammy, mas a Nima tinha inventado vários outros nomes pra chamar ela, quase todos sinônimos de 'gorda'. O resto da equipe achava a Nima hilária.
-5531|MOM: Agora você só está inventando coisas. Eu criei a Nima pra ser melhor que isso.
-5532|YOU: E de onde você acha que ela tirou isso? Vai convenientemente esquecer de todos aqueles comentarinhos que você fazia sobre o corpo da Nima?
-5533|YOU: Você vivia cutucando, dizendo que ela estava engordando demais, ou engordando de menos, ou estragando o corpo comendo o que queria.
-5534|MOM: Eu dizia essas coisas porque me importava com ela! Você está fazendo tempestade em copo d'água.
-5535|YOU: Não demorou muito pra Nima começar a pensar do mesmo jeito que você. A única coisa que ela via quando olhava pra aquela menina eram as mesmas imperfeições.
-5536|YOU: Parecia errado que <i>ela</i> pudesse andar por aí achando que merecia ser feliz.
-5537|MOM: Qual era o objetivo da sua história? Mostrar que a Nima era tão ruim quanto você?
-5538|YOU: Ela só era melhor em esconder. Se bem que não era tão difícil assim. Você só via o que queria ver.
-5539|MOM: Não tente jogar a culpa disso em mim. Se tem alguma coisa, é que eu já sabia que os amigos da natação eram má influência. Eu nos tirei de Vancouver por um motivo.
-5540|YOU: Mudar pra Goldenfield só piorou tudo! Ela só ficou mais violenta, mais cruel.
-5541|YOU: Você nem reparou quando a Nima chegou em casa com os nós dos dedos ralados e ensanguentados e hematomas nos braços. O resultado de ter atacado um garoto na escola.
-5542|YOU: A Nima não tinha um bom motivo pra socar ele, ele até era bem legal com ela. Ela só queria se sentir forte.
-5543|MOM: Cansei de ouvir sobre isso.
-5544|YOU: Foi por isso que ela-
-5545|YOU: -que <i>eu</i> fugi. Eu sabia o quanto isso ia te machucar.
-5546|YOU: Pela primeira vez na vida, era eu que estava no controle.
-5547|MOM: A bondade dela. O amor dela. A alegria dela. As memórias que compartilhamos. Ela era a filha perfeita.
-5548|MOM: Mas tudo isso é a parte fácil de ser a Nima. Qualquer um parece perfeito quando não há nada em jogo.
-5549|MOM: Não, o aspecto mais importante da Nima só aparecia quando as coisas ficavam difíceis pra ela. Responsabilidade.
-5550|MOM: É o que eu mais admirava nela. Como ela conseguia aceitar a realidade e lidar com as dificuldades.
-5551|MOM: Ao longo desses testes, eu vi como <i>você</i> reage às dificuldades, e não estou impressionada.
-5552|MOM: Sua imaturidade fez o rato sofrer à toa... Tudo que você conseguiu fazer foi desistir assim que as coisas não saíram do seu jeito.
-5553|MOM: Sempre que as coisas não saem do seu jeito, você não consegue evitar ser mesquinha e infantil.
-5554|MOM: E apesar de todos os meus esforços, você não consegue levar nenhum desses testes a sério.
-5555|MOM: Você simplesmente se recusa a assumir a responsabilidade ou pedir desculpas pelos seus erros.
-5556|MOM: Você nem sente muito pelo que me fez passar.
-5557|MOM: É quase como se você tivesse... regredido.
-5558|MOM: A Nima não era assim. Ela era uma menina tão atenciosa e compreensiva. Tão inteligente e tão madura pra idade dela.
-5559|MOM: Ela sempre fazia o que tinha que fazer, fosse cuidar da casa, fosse cuidar de mim.
-5560|YOU: Por que você está falando de mim como se eu nem estivesse aqui?
-5561|Te irrita ver ela agindo como se tivesse alguma noção de quem a Nima era, de quem você era naquela época. É realmente ridículo como ela conseguia ser tão alheia ao que estava literalmente na cara dela todo santo dia.
-5562|YOU: Ela era a adulta da casa, é? Eu não sou a Nima porque não fico te paparicando?
-5563|MOM: Não distorça minhas palavras. É claro que <i>eu</i> ainda era a mãe dela.
-5564|MOM: Era eu quem mantinha um teto sobre nossas cabeças e cuidava dela. Diferente de você, ela era madura o bastante pra aliviar o meu fardo.
-5565|YOU: Então ser madura é só esconder quem você é e cuidar dos outros até surtar? Entendi, posso ser igualzinha a ela.
-5566|MOM: Que diabos tem de errado com você? Você enlouqueceu de vez?
-5567|YOU: Sabe, a Nima não queria de verdade ser essa <i>cuidadora responsável </i>pra você. Não mesmo.
-5568|YOU: Mas vamos ser sinceras aqui, você não liga pra quem a Nima realmente era. Você não liga que ela amava arte, e coisas fofas, e natação.
-5569|YOU: Você ignorou tudo que aconteceu e que não encaixava na imagem da Nima que você queria ter.
-5570|YOU: Tipo o que aconteceu quando ela viu o personagem novo da série do Garoto Tomate. O reluzente Príncipe Romã na vitrine.
-5571|YOU: Ela queria tanto aquele brinquedo que surtou! A Nima sentou ali mesmo na rua e não queria sair, chorando que o Papai teria comprado pra ela.
-5572|MOM: Aquilo foi uma coisa isolada. Ela era mais nova na época. Ela não era assim o tempo todo.
-5573|YOU: E quer saber mais? A Nima fazia corpo mole nas atividades extracurriculares e no voluntariado sempre que podia. Lembra da escola de chinês?
-5574|MOM: Isso é ridículo. Ela era uma aluna excelente. A nota mais baixa que ela tirou foi um A-.
-5575|YOU: Se você tivesse se dado ao trabalho de olhar as tarefas dela, ia ver que tudo que ela fazia naquelas aulas era desenhar o Garoto Tomate nos cadernos e colocar o sono em dia.
-5576|MOM: Os professores dela nunca—
-5577|YOU: Eles não ligavam pro aprendizado dela. Só ligavam pro seu dinheiro, então mandavam todas as crianças pra casa com A.
-5578|YOU: Na vida real, ela sempre tinha que fazer o papel da menina madura, da filha perfeita pra você.
-5579|YOU: Ela tinha que empurrar tudo que ela realmente era, todas as coisas que ela amava de verdade, pro espaço de fantasia na mente dela.
-5580|YOU: Perto do fim, a Nima estava ficando bem boa em dividir a mente e o corpo em dois. Ela conseguia sonhar acordada fazendo quase qualquer coisa.
-5581|YOU: Lá pelo fim, ela mal se sentia uma pessoa de verdade.
-5582|YOU: Mas quando ela fugiu - não, quando eu fugi, foi como se eu finalmente tivesse me recomposto. Eu finalmente conseguia ver um futuro em que eu não odiava tudo na minha vida.
-5583|MOM: Para de falar dela. Para de falar como se você soubesse de alguma coisa!
-5584|YOU: As poucas horas em que eu fiquei livre foram as mais felizes que eu já senti. Pela primeira vez, eu não precisava imaginar a minha fuga.
-5585|MOM: A maturidade dela. A bondade dela. O amor dela. O sorriso feliz dela. Ela era a filha perfeita.
-5586|MOM: Mas a filhinha de qualquer um poderia ser uma filha perfeita. Sabe o que fazia a Nima ser minha?
-5587|YOU: Hã?
-5588|MOM: Eram as coisas que só ela lembraria. Eram as memórias dela que faziam dela única.
-5589|MOM: As dificuldades que enfrentamos juntas, as experiências e os objetos que ela guardava com carinho. A Nima não ia simplesmente esquecer tudo isso.
-5590|MOM: Mas você... é quase como se tivesse esquecido completamente quem a Nima deveria ser.
-5591|MOM: Você não pode simplesmente me manipular pra eu esquecer quem a Nima realmente era.
-5592|YOU: Você disse que eu tenho amnésia, não disse? Não é esse o objetivo desses testes? Me ajudar a lembrar?
-5593|MOM: Não, não, o objetivo desses testes é garantir que você é a Nima.
-5594|YOU: Do que você está falando? Só porque eu esqueci algumas coisas? Isso não quer dizer nada!
-5595|YOU: Eu vou melhorar, Mãe. Eu só... preciso de mais tempo.
-5596|Ela fecha os olhos e desvia o olhar de você.
-5597|MOM: Sempre tão boa em se fazer de inocente. Sabe, houve um tempo em que eu teria acreditado em você. Um tempo em que eu teria ignorado todos esses defeitos, dito que estava bom o bastante e seguido em frente.
-5598|MOM: Eu até deixei você subir uma vez. Que idiota. Eu estava tão animada por ter você de volta.
-5599|YOU: Eu não lembro disso...
-5600|MOM: Claro que não. Quer saber o que aconteceu?
-5601|Uma sensação terrível começa a subir dentro de você. Você impede que seu rosto se contorça numa careta.
-5602|MOM: Eu acordei na manhã seguinte com batidas na porta. Foi estranho, já que eu tinha me esforçado pra manter as visitas longe.
-5603|MOM: Era o nosso vizinho, ele estava transtornado. Tinha vindo me contar que o cachorro dele tinha sumido e queria saber se eu tinha visto.
-5604|MOM: Foi aí que começou a se infiltrar, esse pavor insuportável, nauseante.
-5605|MOM: Eu disse que não sabia de nada, o que não era mentira, mas eu mal estava enganando a mim mesma.
-5606|MOM: Só tive a confirmação quando dei um passo no quintal. Foi lá que encontrei o corpo. Mutilado, dilacerado... Eu nem conseguia distinguir o que aquilo tinha sido.
-5607|MOM: E lá estava você. De pé em cima dele, com sangue ainda pingando da boca.
-5608|MOM: Você me viu e... acenou.
-5609|Você queria mostrar pra sua mãe o que tinha conseguido pra ela.
-5610|A história dela provoca pontadas dolorosas de vergonha e nojo. Você agarra a cabeça e tenta não vomitar.
-5611|YOU: Eu tô te dizendo que eu não fiz isso. Aquela não era eu!
-5612|MOM: Ah, eu sei que não era você, isso seria impossível.
-5613|MOM: Aquela eu já matei.
-5614|Seu corpo congela.
-5615|YOU: ...O quê?
-5616|MOM: Não, você é algo novo. Mas eu aprendi a lição. Eu sei do que você é capaz.
-5617|YOU: Eu não vou machucar nada! Eu não quero fazer isso! Você tem que acreditar em mim!
-5618|O que faz de você, <i>você.</i>
-5619|Você se lembra de uma antiga campanha de utilidade pública, um clipe curto que você deve ter visto mil vezes.
-5620|Uma criança faz golpes de caratê na frente do oceano, outra é obcecada por insetos, uma terceira dança numa lavanderia.
-5621|Todas querem saber qual é a sua 'parada'. Assim como elas, você deve ter um interesse que usou como pedra fundamental da sua identidade.
-5622|Ninguém é bom em tudo, mas todo mundo é bom em alguma coisa.
-5623|Acho que ela não viu essa campanha...
-5624|Normalmente você guarda esses pensamentos pra si, mas a resposta parece tão óbvia.
-5625|YOU: A minha... aparência?
-5626|MOM: Vamos cavar um pouco mais fundo.
-5627|São os seus sentimentos que mais interessam a ela.
-5628|E você tem um monte deles pra escolher.
-5629|Diga-se de passagem: você só tem permissão pra sentir <i>metade</i> dessas emoções.
-5630|YOU: Ter medo de você?
-5631|MOM: Claro que não. Minha própria filha não tem nada a temer de mim.
-5632|MOM: Nenhum mal duradouro vai te acontecer aqui embaixo. Eu me certifiquei disso.
-5633|MOM: Dito isso, é bom que você entenda que eu estou falando sério.
-5634|MOM: Mas eu estou procurando algo mais específico.
-5635|Todas as suas memórias e associações são bem claras sobre isso.
-5636|YOU: Eu gosto de nadar!
-5637|MOM: Ah... Isso é bem superficial.
-5638|MOM: Claramente não importava tanto assim pra você, já que você saiu da equipe de natação.
-5639|YOU: Mas eu ainda gosto de nadar...
-5640|MOM: Disso eu não tenho dúvida, não. É bom fazer exercício.
-5641|MOM: Só não acho que você realmente se importava.
-5642|MOM: Você devia tentar se entender melhor do que simplesmente recitar seus interesses.
-5643|YOU: Ficar sozinha...
-5644|MOM: Acho esse drama muito deselegante.
-5645|MOM: Eu passei bastante tempo com você nos últimos dias.
-5646|YOU: Ser uma pessoa bem-sucedida como você?
-5647|MOM: Eu pensei nisso...
-5648|MOM: Eu admirava a garra da Nima de ser a melhor. Ela se entregava de corpo e alma a tudo que fazia. Se destacava nos esportes, ia muito bem nos estudos e cuidava de tantas tarefas em casa.
-5649|MOM: No fim, não é o que ela fazia, mas <i>por que</i> ela fazia.
-5650|MOM: Tem alguma ideia?
-5651|YOU: Cozinhar pra você?
-5652|MOM: Perto, mas não exatamente. Pergunte-se <i>por que</i> você cuidava de toda a comida e vai ter a resposta.
-5653|YOU: Te ajudar com a sua pesquisa.
-5654|Há algumas memórias de viagens que você fez com ela. Você encontrou amostras importantes pra pesquisa dela.
-5655|Atualmente, você também é uma amostra importante na pesquisa dela.
-5656|MOM: Eu tenho muita sorte de ter alguém com quem posso contar.
-5657|MOM: Minha filha é muito mais madura que uma menina comum de treze anos.
-5658|MOM: Podemos ser mais específicas?
-5659|YOU: Estar viva.
-5660|Ela franze profundamente a testa e inclina a cabeça para o lado.
-5661|MOM: Você estar viva é o mínimo, isso não faz de você a Nima.
-5662|MOM: Com certeza você tem se esforçado ao máximo, chegou até aqui.
-5663|MOM: Você não pensa nisso mais a fundo? Em quais são as facetas da sua identidade?
-5664|MOM: Eu te conheço bem, afinal, sou sua mãe. Mas a essa altura você já deve se conhecer.
-5665|MOM: Se você nunca tentou pensar nisso antes, por que não pensar comigo agora?
-5666|YOU: Ir pra cama na hora certa?
-5667|MOM: Ora, Nima, agora não é hora pra sarcasmo.
-5668|YOU: Limpar a sua bagunça.
-5669|Consertar a confusão que ela causou...
-5670|MOM: Não gostei desse tom.
-5671|MOM: Eu poderia usar essa resposta contra você, mas chegaremos lá...
-5672|MOM: Por que você não tenta responder de novo?
-5673|YOU: Ser como o Papai...
-5674|MOM: ...Para de agir como se ele fosse algum herói. Ele não está mais aqui. Ele não vai te salvar.
-5675|Você não sabe bem como responder. Você olha pra ela, horrorizada.
-5676|Não provoque ela.
-5677|Você relembra seus sonhos e pensa se há algo neles que possa usar.
-5678|Tentar se entender é uma coisa, mas eu me pergunto se vale a pena.
-5679|Está claro que não é isso que ela quer de você.
-5680|Talvez você conseguisse conversar com ela.
-5681|Você olha bem pra ela e acha mesmo que dá pra argumentar com ela?
-5682|YOU: Ficar no porão?
-5683|MOM: Já cansei de me repetir...
-5684|MOM: Essa é uma situação temporária, o problema em questão vai se resolver eventualmente, mas você vai precisar <i>confiar</i> em mim.
-5685|YOU: Não adianta... Eu nunca vou sair daqui.
-5686|MOM: Ora, ora... Eu odeio fatalismo quase tanto quanto odeio sarcasmo.
-5687|MOM: Tente de novo.
-5688|YOU: Cuidar de gente velha?
-5689|Você deixa a insinuação aberta o bastante pra incluir ela na categoria de gente velha.
-5690|MOM: Não seja engraçadinha.
-5691|YOU: Roubar coisas.
-5692|MOM: A Nima não era ladra.
-5693|YOU: Você não sabe nada sobre mim. Eu lembro, eu roubei a carteira da Pearl pra comprar uns sapatos com cara de idiota.
-5694|MOM: Que história interessante.
-5695|YOU: Ser perfeita.
-5696|MOM: É verdade, a Nima tinha muito do que se orgulhar.
-5697|MOM: Eu pensei em jeitos de testar isso, pra ter certeza de que você é exatamente como eu me lembro.
-5698|MOM: Mas pareceu redundante. Afinal, se você tivesse tudo de que precisa, obviamente teria o seu orgulho.
-5699|Você pensa no que o seu reflexo estava dizendo.
-5700|Você sente que ainda não é hora de uma decisão. O que ela está fazendo aqui é mais como um gato brincando com um rato antes de comê-lo.
-5701|Logo ela vai tirar a máscara.
-5702|Manter a cabeça no lugar. Manter o estado frágil de calma perpétua que está te sustentando.
-5703|Você tem medo do escuro, você percebe. Isso existe desde o começo, mas você não tinha como fugir da sensação, então só foi ignorando.
-5704|YOU: Ser normal.
-5705|MOM: Sim, mas o que eu quero é que você defina o que é normal.
-5706|YOU: Te perdoar.
-5707|Você olha pra ela com seriedade e ela devolve o olhar. Suas feições severas se desfazem um pouco.
-5708|Ela parece cansada.
-5709|MOM: Não...
-5710|MOM: Eu não quero o <i>seu</i> perdão.
-5711|YOU: Eu não sei.
-5712|MOM: Com certeza você consegue fazer melhor que isso.
-5713|MOM: O que a gente esteve fazendo esse tempo todo?
-5714|MOM: Você não se perguntou nem uma vez?
-5715|MOM: Não se perguntou por que está aqui?
-5716|MOM: Me diga. Qual é o objetivo disso?
-5717|YOU: Fazer arte?
-5718|MOM: Não estamos mais fazendo o teste de desenho.
-5719|YOU: Matar o Whiskers.
-5720|MOM: No geral, é importante priorizar a sua própria segurança em vez de um rato.
-5721|MOM: A Nima faria a coisa altruísta, tentaria salvar o rato... embora eu discorde...
-5722|MOM: Vamos chamar isso de dica, hein?
-5723|MOM: Bom dia, Nima. Hoje é o último dia de testes.
-5724|Sua mãe sorri com compaixão, há um leve brilho de esperança nos olhos dela. Mas ela não olha pra você.
-5725|MOM: Do jeito que as coisas terminaram ontem... Eu me sinto mal.
-5726|MOM: Pra ser sincera, você se saiu muito bem. Sua memória está voltando, você parece mais você mesma a cada dia.
-5727|MOM: Acho que um jeito de ver é que estamos começando a brigar como família de novo... Talvez seja um bom sinal.
-5728|Você ainda tem perguntas sem resposta. Uma parte de você se arrepende de não ter pressionado mais. De não saber o que dizer.
-5729|YOU: Hum... Desculpa.
-5730|Mas 'desculpa' só <i>parece</i> ser a coisa que você deveria dizer.
-5731|MOM: Eu também peço desculpas.
-5732|Ela mexe na bolsa e tira algo... estranho.
-5733|MOM: Aqui, pode ser meio extravagante, mas...
-5734|MOM: Bem, é a sua comida favorita. Duvido que isso fosse te impedir.
-5735|Você olha fundo para a carne.
-5736|Pontadas sobem pela sua pele, arrepios formam uma estrada de paralelepípedos subindo pelo seu braço.
-5737|Eles correm dos seus dedos até a nuca.
-5738|MOM: Nima? Você parece... perturbada?
-5739|YOU: Eu tô...
-5740|A faca dela reluzia na luz enquanto ela a segurava acima de você. Você se lembra do cantarolar nauseante dela. A canção de ninar que virou trilha sonora da sua autópsia.
-5741|MOM: Nima.
-5742|A cabeça dela se inclina para o lado. Ela espera uma resposta rápida.
-5743|YOU: Eu tô confusa... Isso é um teste?
-5744|MOM: É... vamos chamar de seu teste final.
-5745|MOM: Eu quero que você coma, Nima.
-5746|YOU: Por quê?
-5747|MOM: Que pergunta boba. Você ama Sashimi. Tem algo estranho nele?
-5748|Diga que não.
-5749|MOM: Não tem por que se segurar.
-5750|MOM: Vai em frente. Dá uma mordida.
-5751|Você pisca para afastar as alucinações.
-5752|Você conclui que não deve ter tido uma boa noite de sono ontem.
-5753|Você sabe quem você é. Você é Nima Lee, filha de Annabelle Lee.
-5754|YOU: Obrigada, Mãe!
-5755|Ela não te deu hashis, você é obrigada a comer com as mãos.
-5756|Você pega uma fatia de carne entre os dedos e a leva devagar até a boca.
-5757|Com cuidado, você arranca um pedaço da carne com os dentes da frente.
-5758|O suco da carne se acumula nas bordas da sua língua.
-5759|Você enfia o resto do peixe na boca.
-5760|Você coloca a mão sobre a boca para se obrigar a mastigar.
-5761|A carne se desfaz na sua língua. Como qualquer comida em que a Mãe põe a mão, o gosto é horrível.
-5762|Você sente o gosto dos caroços de tecido cicatricial. A carne em si está arruinada pelo medo, amarga, estranhamente ácida.
-5763|Você não aguenta deixar aquilo na boca, tapa o nariz e se obriga a engolir.
-5764|YOU: Bom... Mãe... Eu agradeço o gesto, mas não posso dizer que você melhorou...
-5765|Ela sorri sinceramente, com lágrimas se formando no canto dos olhos.
-5766|MOM: É... Você tem razão. Eu nem devia ter tentado.
-5767|Você ri junto com ela.
-5768|MOM: Tudo bem, Nima. Acabou. Os testes terminaram, você passou.
-5769|YOU: O quê, porque eu comi a sua comida? Era só isso que você queria esse tempo todo.
-5770|MOM: Para. Claro que não. Eu só...
-5771|MOM: Eu só queria ter certeza de que era você de verdade.
-5772|Sua mãe te puxa para um abraço caloroso e cheio de amor e, pela primeira vez, ela não estremece.
-5773|Ela chora enquanto te abraça.
-5774|YOU: Você tá me molhando de lágrima!
-5775|MOM: Azar o seu. Você vai ganhar um abraço.
-5776|Pegue sua raiva e guarde ela num pote. Vamos usá-la depois. Quando tivermos a chance de nos vingar.
-5777|Por enquanto... Você sabe quem deve ser.
-5778|Você engole o nojo e se obriga a sentir fome.
-5779|A carne se desfaz na sua língua. Como qualquer comida em que a Mãe põe a mão, o gosto é horrível.
-5780|YOU: Nossa... Uau.
-5781|YOU: Isso tá <i>muito</i> bom. Que peixe é esse?
-5782|MOM: Tudo bem, querida. Não precisa me poupar. Nem imagino o quão ruim deve estar.
-5783|Abrace ela de volta. Forte.
-5784|MOM: Que pena. Você vai ganhar um abraço.
-5785|Você sente o cheiro da carne, a sensação de familiaridade. Isso só pode significar uma coisa.
-5786|YOU: Mãe?! Esse é o James!?
-5787|Você se levanta da cadeira com raiva, batendo os punhos na mesa.
-5788|Em vez de demonstrar culpa ou vergonha, ela sorri.
-5789|YOU: Por que você faria isso!? Você é louca de verdade!
-5790|MOM: Ora... Por que você acha que isso é o James?
-5791|YOU: É... É ele, eu sei.
-5792|YOU: Eu sinto o cheiro no sangue dele, a familiaridade, o aquário e a comida do Papai.
-5793|YOU: Eu sinto o cheiro do medo dele também, a tortura da faca cortando a carne dele.
-5794|YOU: Você matou ele, não matou!?
-5795|MOM: Que reação muito estranha.
-5796|MOM: Não posso te culpar, a Nima ficaria horrorizada ao ver como o peixinho de estimação dela acabou... envolvido nesse teste.
-5797|MOM: Mas... como você poderia reconhecê-lo? Retalhado assim, só a carne no prato.
-5798|MOM: Você sente o cheiro de que é o James? Isso é ridículo.
-5799|MOM: E mesmo assim... Isso acontece toda vez.
-5800|MOM: É algum tipo de psicose.
-5801|MOM: Eu já conseguia ver nos seus olhos. O jeito como você ficou tensa.
-5802|MOM: Um teste cruel, sem dúvida, mas uma referência necessária pra ver o quanto você avançou.
-5803|YOU: Sou eu.
-5804|Você levanta a mão e a coloca ao lado do cadáver do peixe, ao lado do seu cadáver.
-5805|YOU: O peixe já está dentro de mim, mais um degrau no caminho que me trouxe até este momento, até este indivíduo.
-5806|YOU: A faca desliza pelo meu corpo, cutucando e remexendo até que cada milímetro de carne exposta seja revelado e analisado sob a luz.
-5807|YOU: E agora você tenta me dar eu mesma pra comer?
-5808|MOM: Que reação muito interessante, Nima.
-5809|YOU: Que tipo de teste é esse?
-5810|MOM: É uma coisa estranha que eu notei cedo. Você sempre teve uma reação negativa a esse peixe.
-5811|MOM: Compreensível, eu suponho. Mas... parece ativar algum tipo de psicose.
-5812|MOM: Virou um bom teste de referência. Um jeito de ver o quanto você avançou.
-5813|Talvez... você não esteja pronta pra seguir em frente depois do que aconteceu ontem à noite. Ela não te deu uma resposta satisfatória.
-5814|Você está tão perto. Não jogue tudo fora tentando cuspir na cara dela.
-5815|YOU: Mãe. O que você fez pra me curar?
-5816|MOM: Nima... Acho que a gente devia simplesmente deixar isso pra lá.
-5817|YOU: Eu só quero ouvir você dizer.
-5818|MOM: Por que você está pensando nisso?
-5819|Ela alterna o olhar entre você e o peixe. Ela estuda seus olhos em busca de qualquer pista que ilumine a hipótese dela.
-5820|YOU: Você fez alguma coisa comigo. Você praticamente admitiu ontem à noite.
-5821|YOU: Não que eu ache que algum dia estive quebrada.
-5822|MOM: Talvez eu tenha me enganado na minha análise. Achei que você estava indo bem.
-5823|YOU: Eu estaria <i>muito melhor</i> se você realmente tivesse tentado me curar.
-5824|YOU: Sabe, um quarto bem ensolarado, chá e conversas, um monte de objetos familiares e passeios regulares lá fora, no mundo.
-5825|MOM: Você ia adorar isso, né?
-5826|MOM: Eu sei que não devo confiar em você nem com a menor dose de liberdade.
-5827|YOU: Claro, porque eu estou <i>obstinada</i> em te enganar. Ia te matar agir como minha mãe só dessa vez?
-5828|MOM: Me diga você...
-5829|Ela olha para o lado e bufa.
-5830|MOM: Você vai comer o sashimi ou não?
-5831|YOU: Eu não vou mais fazer nada do que você manda.
-5832|Você encontrou o corpo do James Pond no bunker, mas faltavam partes dele. Você acabou de descobrir para onde foi a carne que faltava.
-5833|Você se lembra do som de alguém cantarolando. A sensação de queimadura gelada de uma faca escavando a sua carne.
-5834|Você não pode deixar ela saber...
-5835|As memórias são suas. Estão na sua cabeça. Pertencem a você. Você não sabe por quê, não quer saber por quê, prefere ignorar.
-5836|Você foi o James Pond... um dia. <I>Ela espera que você consuma a si mesma.
-5837|Você precisa superar isso. É a última salvaguarda, o teste feito pra garantir que você não se lembre.
-5838|Mas você <i>se lembra</i>.
-5839|Você está faminta. Não come nada há dias. A comida que ela te deu ontem à noite não chegou nem perto de te saciar.
-5840|Mesmo assim... você olha pra essa <i>coisa</i> no prato à sua frente e não consegue sentir fome.
-5841|Não existe mundo em que você coma isso porque quer.
-5842|YOU: Obrigada... essa é a minha comida favorita.
-5843|MOM: É, eu sei.
-5844|MOM: O que foi? Você não quer comer?
-5845|MOM: Imagino que você esteja se perguntando se pode confiar na minha comida, né?
-5846|YOU: Hehe... bom, sabe como é...
-5847|MOM: Bem, essa não é como as minhas outras comidas. Eu me esforcei muito pra garantir que tivesse <i>exatamente</i> o gosto que você espera.
-5848|MOM: Eu queria dar à minha filha preciosa uma recompensa por tudo que ela passou.
-5849|MOM: Você não vai me decepcionar, né?
-5850|YOU: Não... Mãe.
-5851|YOU: Eu... devo recusar?
-5852|MOM: Como assim, querida?
-5853|YOU: Quando você me deu o congee... você meio que esperava que eu não comesse... é a mesma coisa?
-5854|MOM: Não, querida.
-5855|MOM: Eu não quero que você entenda nada errado.
-5856|MOM: É <i>muito</i> importante que você coma isso. Nem que seja... só pra me dizer como ficou.
-5857|MOM: Eu me esforcei tanto pra fazer.
-5858|YOU: Foi você que fez?
-5859|MOM: Foi.
-5860|YOU: É seguro comer?
-5861|Sua mãe não responde. Ela continua te olhando com expectativa.
-5862|Por algum motivo, você começa a chorar. Você leva a mão ao rosto, pega uma lágrima que escorre pela bochecha e a chupa do dedo.
-5863|YOU: Eu não sei...
-5864|Você se pega imaginando como seria ser um peixe.
-5865|Só flutuar num aquário sem nada com que se preocupar além da próxima vez que receber ração dos céus.
-5866|A ocasional emissão de bolhas do castelo afundado no fundo do seu lar.
-5867|O lento sepultamento das algas subindo pelas paredes de vidro da sua prisão.
-5868|Você pode pastar nelas como uma vaquinha subaquática, mas elas não vão te sustentar para sempre.
-5869|... Ser peixe provavelmente deve ser uma droga.
-5870|O vazio no seu estômago cresceu. Você não podia gastar energia pra se mexer.
-5871|Você subiu a cabeça até a borda dura do mundo, sugou os tufos de algas que por acaso flutuavam perto da sua boca.
-5872|Uma lenta flutuação até o fundo.
-5873|Você olha para o pedaço no prato. Seu estômago revira. Sua boca se enche d'água. A baba se acumula nos cantos dos seus lábios.
-5874|Você gostaria de vomitar.
-5875|Seria bom se conhecer, né? Entender completamente o que ela fez com você.
-5876|Você sentia o gosto do tecido cicatricial derretendo na sua língua.
-5877|Uma memória volta de repente.
-5878|Você trapaceou pra ganhar a feira de ciências da escola. Se aproveitou do laboratório do seu pai e do estudo dele sobre os padrões das carpas koi.
-5879|As escamas tinham uma vermiculação. Olha, ainda dá pra ver na carne.
-5880|Mas ele ficou orgulhoso. Depois que você chegou em casa com o prêmio, ele fez um banquete pra você e te deu sua própria carpa koi pra criar como amiga.
-5881|É um sinal. Um sinal pra outros membros da espécie? Ela é que tem as teorias... Pra você, é simplesmente como as coisas são.
-5882|É por isso que você quer ser bióloga marinha como ele.
-5883|Sushi te lembra Vancouver.
-5884|Você lembra que às vezes o treinador levava a equipe de natação pra comer sushi, pra manter o moral alto.
-5885|Recompensa... Houve alguma recompensa nisso?
-5886|Ele sempre sugeria pizza, mas a criançada passava por cima dele e exigia sushi.
-5887|'Tá bom, suas lontras-marinhas', ele ria e concordava a contragosto.
-5888|Às vezes a luz se apagava, a temperatura na sua prisão caía, o instinto de fugir se dissipava.
-5889|Às vezes você e suas amigas também saíam. A Tiffany sempre insistia em sushi e chá de bolinha nas festas de aniversário dela.
-5890|O peixe é um eco num quarto escuro. Um nada garantido, e ainda assim a ilusão de uma sombra persiste. Você não está sozinha.
-5891|Mas você não pode estar em dois lugares ao mesmo tempo.
-5892|Muitas coisas são verdade e, ainda assim, não têm palavras humanas que as descrevam.
-5893|YOU: Tem certeza que você não tá brava por causa de ontem à noite?
-5894|MOM: Não, querida, como você pode pensar isso? Olha essa refeição que eu fiz pra você.
-5895|YOU: Eu fiquei pensando se... talvez eu fosse ser castigada pelo que aconteceu.
-5896|MOM: Você acha que isso é um castigo?
-5897|Seu olho treme.
-5898|YOU: Não... isso é uma recompensa.
-5899|MOM: Então por que você acharia que eu estava brava?
-5900|Você não sabe bem o que responder.
-5901|Isso é só um peixe. Não há motivo nenhum para você sentir qualquer familiaridade com essa refeição.
-5902|Você é o que você come.
-5903|Isso é só um ditado, não representa nenhuma semelhança real.
-5904|Mesmo assim... você continua a questionar.
-5905|É claro. Depois de tudo que você já passou.
-5906|Mais um teste.
-5907|Eles nunca vão parar. Toda vez que você comer. Toda vez que piscar.
-5908|Ela sempre vai te avaliar pelo padrão estabelecido pelo luto dela.
-5909|Não adianta resistir.
-5910|Você olha fundo para os filés de carne espalhados no prato à sua frente.
-5911|É desconfortável, como o espelho, como toda vez que você é obrigada a olhar para o próprio rosto.
-5912|Você percorre a biblioteca do seu cérebro procurando qualquer coisa positiva que isso possa evocar.
-5913|Sair pra jantar com seu pai? Uma ida levemente rebelde ao shopping com as amigas?
-5914|Não há nada.
-5915|Tudo que isso te faz pensar... é que você não é diferente.
-5916|Você é carne.
-5917|Você se pergunta como seria. Sentir a faca sob a sua carne.
-5918|Ela corta devagar, rasgando tendões finos como teia de aranha e desprendendo uma fatia delicada de carne. O corte é nobre, a parte gordurosa em volta da barriga.
-5919|Você comeria um pouquinho de si mesma, só pra ver como a carne se desfaz na língua.
-5920|Não há nada de errado em pensar isso, né? Todo mundo já pensou nisso pelo menos uma vez.
-5921|Qual é a diferença entre você e esse peixe?
-5922|Você comeria o cadáver de um ser humano?
-5923|Você comeria a si mesma?
-5924|Você se lembra de como seu sangue formiga enquanto o sono se espalha pelo seu corpo.
-5925|Ele se acumula nos seus dedos, se assenta nos seus ouvidos.
-5926|Frio e agradável.
-5927|Logo esse desconforto vai passar. Você vai pegar esse pedaço de carne, matar o ressentimento silencioso na sua alma e consumi-lo. Você vai se tornar como ela.
-5928|Você vai mastigar, vai sentir o gosto da forma e da textura, o trauma preservado na carne vai derreter na sua língua. Você vai se exaltar nessa agonia. Compartilhá-la uma última vez.
-5929|Então você vai engolir e fazer desse passado uma parte do seu presente.
-5930|Seu espírito vai dormir em paz.
-5931|Lá em Vancouver... Você fugiu de casa.
-5932|Foi na noite antes de você e a Mãe se mudarem. Todas as caixas estavam prontas, tudo estava pronto pra partir. Tudo, menos você.
-5933|Sua mãe estava trabalhando até tarde, tinha pedido pra você empacotar a cozinha... Você estava cansada.
-5934|Você meio que só parou. Saiu de casa e ficou vagando por aí. Passou pelas casas de pessoas com quem você andava quando criança. Algumas tinham se mudado havia muito tempo.
-5935|Então você acabou chegando à praia.
-5936|Você foi nadar uma última vez. Meio que só entrou na baía de shorts e ficou parada com a água na altura da barriga.
-5937|Estava frio, você sentiu vontade de simplesmente... continuar andando.
-5938|Um velho veio correndo até a margem. Ele te chamou pra voltar.
-5939|Ele disse 'o que você está fazendo? Isso é perigoso! Vai pegar um resfriado. Cadê a sua mãe?'
-5940|Você disse que ela não ligava pra você. Ficou com vergonha, aquilo estava virando um escândalo e tudo que você queria era ficar sozinha consigo mesma.
-5941|A vergonha te fez voltar pra margem. Só pro caso de os gritos dele chamarem mais atenção.
-5942|Você ficou sentada com ele por algumas horas. Nunca soube o nome dele, mas ele te contou todo feliz sobre os netos. Perguntou se vocês estudavam juntos. Perguntou quem você conhecia, procurou conhecidos em comum.
-5943|Você não conhecia nenhum dos parentes dele. Você percebeu o quanto era excluída.
-5944|Ele disse 'Sua mãe se importa, não existe pai ou mãe no mundo que não se importe com os filhos. Você devia ir pra casa e ser forte por ela, tá bom?'
-5945|Ele se ofereceu pra te acompanhar de volta, mas você recusou. Disse que estava se sentindo melhor e simplesmente saiu correndo.
-5946|A cura é o que te trouxe até aqui. Essa sensação é só o efeito colateral.
-5947|Você se pergunta se daria pra poupar uma dose pro seu pobre amigo aqui.
-5948|Aí não haveria mais necessidade de sofrer o luto ou sentir vergonha. Vocês poderiam simplesmente ficar todos juntos.
-5949|Em vez disso, a onda está prestes a colapsar. Os dois vetores vão se encontrar no gráfico e depois se afastar um do outro.
-5950|Você não foi feita pra ficar sozinha... Você foi feita pra isso.
-5951|Mantenha as linhas juntas.
-5952|Você e sua mãe costumavam assistir novelas médicas juntas quando ela chegava tarde da noite.
-5953|Era um pequeno ritual. Ela chegava lá pelas onze e dizia: 'Nima, o que você ainda está fazendo acordada?'
-5954|Você explicava que só queria ter certeza de que ela chegaria bem, e ela sorria e te perdoava: 'Tá bom... vamos ligar a TV então? Meu dia foi longo.'
-5955|A série era sempre a mesma.
-5956|'Se vamos salvar essa garota, vamos precisar fazer algo drástico.'
-5957|'Doutor, não! Não sabemos nada sobre os efeitos colaterais desse procedimento.'
-5958|'Para o inferno com os efeitos colaterais. Já passou nos testes em animais. Sou médico, faço esse trabalho pra <i>salvar</i> vidas, não pra debater ética.'
-5959|A enfermeira desmaia de paixão.
-5960|Às vezes sua mãe dividia um saco de doces e apontava os erros médicos.
-5961|Eram muitos.
-5962|Você se lembra de uma das suas criaturas oceânicas favoritas: o caranguejo-ermitão.
-5963|Pequenos titãs da reciclagem. Não só comem todo o lixo e os detritos que descem flutuando até o oceano.
-5964|Eles também vivem nas carcaças esqueléticas de invertebrados mortos.
-5965|Não deixam nada ser desperdiçado. Só rastejam pra dentro e fazem um novo lar pra si.
-5966|Até que, claro, ficam grandes demais pra ele.
-5967|Seria bom só boiar na superfície do oceano.
-5968|Deixar os peixinhos beliscarem a sua carne.
-5969|Você poderia estar lá com todos os outros.
-5970|Apodrecendo no lugar e olhando pro sol.
-5971|Você não pode recusar. Tem que comer.
-5972|Se você disser não, tudo vai começar de novo.
-5973|Você abre a boca, levemente escancarada como um peixe.
-5974|Controle-se. Você chegou tão longe.
-5975|Você considera as consequências do fracasso.
-5976|Você se imagina à beira de um rio furioso.
-5977|Você está de pé ao longo do dique. Houve uma tempestade, a enxurrada ameaça transbordar. Dá pra ver que a catástrofe está a apenas centímetros de distância.
-5978|Te deram uma colher e um balde. Te deram uma tarefa: usar a colher pra recolher a água.
-5979|Você vê corpos passando, levados pela correnteza. Se não tomar cuidado, vai cair e se juntar a eles.
-5980|Você se imagina andando lá fora.
-5981|De repente, chove. Nada demais, você está acostumada com chuva. Sinceramente, é refrescante.
-5982|Surpresa! Dois quilômetros cúbicos de lama te sepultam numa onda repentina.
-5983|Você se imagina no seu saco de dormir. Está ali há algum tempo. A temperatura agora está aconchegante, perfeita pra dormir.
-5984|De repente, você é erguida por uma mão enorme. Um gigante, uma criatura do folclore.
-5985|Você fica bem quieta enquanto ele te leva embora com cobiça, talvez você pareça preciosa pra ele.
-5986|Você sente o cheiro do sangue dele.
-5987|Logo, ele vai te levar para o seu novo lar.
-5988|Você olha para sua mãe de novo. Por um momento, ela perde toda a familiaridade.
-5989|Ela parece crescer de tamanho, você perde todas as palavras pra descrevê-la, não a vê como Mãe, nem como Annabelle, ela simplesmente... está ali.
-5990|Ela pode fazer o que quiser com você.
-5991|Uma imagem repentina percorre o seu cérebro.
-5992|Você quer enfiar o dedo na boca e morder.
-5993|Transformar o dedo num toco ensanguentado... e então.
-5994|Você quer colocar esse dedo na boca dela. Como se estivesse oferecendo uma mamadeira pra ela mamar.
-5995|Eca... por que você pensou isso? Que nojo.
-5996|Uma imagem de um desenho animado antigo vem à sua mente.
-5997|Aquele da sereia que queria ser humana.
-5998|Ela tinha um amigo trilobita engraçado. Qual era o nome dele?
-5999|Ela enfrentou a Bruxa Anomalocaris no final.
+5500|MOM: Eu sabia! Aquela mulher plantou essas ideias na cabeça da Nima—
+5501|YOU: As pílulas ajudaram! Você não lembra que finalmente parou de me encontrar desmoronada, chorando o tempo todo, que eu finalmente consegui dar conta da agenda insana que você queria que eu tivesse?
+5502|YOU: Mas não durou. A Pearl decidiu que não podia mais me dar porque 'não cabia a ela'.
+5503|YOU: Ela me deixou me virar sozinha, sem nada, igualzinho você fez.
+5504|YOU: Eu voltei a me sentir um caco. Voltei a aguentar toda a sua merda sem ajuda nenhuma.
+5505|MOM: Eu não quero ouvir isso.
+5506|YOU: Foi por isso que eu fugi, eu não tinha mais opção. Não sobrou nada além de você.
+5507|MOM: O amor dela. A alegria dela. A maturidade dela. As memórias que compartilhamos. Ela era a filha perfeita.
+5508|MOM: Mas nada disso importa se você não é capaz nem do mínimo de humanidade.
+5509|MOM: O aspecto mais importante de ser a Nima é simplesmente ser uma boa pessoa. Ela tinha uma noção forte do que é certo e errado.
+5510|MOM: Mas, claramente, deve estar faltando essa parte do seu cérebro. Você age como se não tivesse consciência nenhuma.
+5511|Eu não acho que exista outra forma de explicar seus... comportamentos estranhos...
+5512|De algum jeito, você regrediu a uma fera.
+5513|Tudo em que você consegue pensar, tudo com que se importa, é comer...
+5514|Você só pensa em si mesma e nos seus desejos egoístas.
+5515|MOM: Você tentou comer o Whiskers...
+5516|MOM: Você queimou o Whiskers até a morte...
+5517|MOM: Como você pôde machucar aquele pobre rato...
+5518|MOM: Eu não criei a Nima pra agir assim.
+5519|MOM: Não, a Nima era diferente. Ela tinha um forte senso de justiça. Sempre queria fazer o que era justo. E isso significava ser gentil com tudo ao redor dela.
+5520|MOM: Eu sei que é clichê, mas ela realmente não fazia mal a uma mosca.
+5521|YOU: Por que você fica falando como se eu nem estivesse aqui?
+5522|É claro, ela só te enxerga como essa versão pura e ideal de você mesma, sem nenhuma aresta. Mas você sabe a verdade, você conhece as partes que a Nima tentava esconder.
+5523|YOU: Você não faz ideia de quem a 'Nima' era. Como faria? Tinha um monte de coisas que ela fazia e nunca contava pra ninguém.
+5524|MOM: A Nima não guardava segredos de mim.
+5525|YOU: Sério? Ela alguma vez te contou que fazia bullying com uma menina da equipe de natação? Ficou tão feio que a menina saiu da equipe.
+5526|MOM: O quê? Isso não é verdade.
+5527|YOU: O nome dela era Tammy, mas a Nima tinha inventado vários outros nomes pra chamar ela, quase todos sinônimos de 'gorda'. O resto da equipe achava a Nima hilária.
+5528|MOM: Agora você só está inventando coisas. Eu criei a Nima pra ser melhor que isso.
+5529|YOU: E de onde você acha que ela tirou isso? Vai convenientemente esquecer de todos aqueles comentarinhos que você fazia sobre o corpo da Nima?
+5530|YOU: Você vivia cutucando, dizendo que ela estava engordando demais, ou engordando de menos, ou estragando o corpo comendo o que queria.
+5531|MOM: Eu dizia essas coisas porque me importava com ela! Você está fazendo tempestade em copo d'água.
+5532|YOU: Não demorou muito pra Nima começar a pensar do mesmo jeito que você. A única coisa que ela via quando olhava pra aquela menina eram as mesmas imperfeições.
+5533|YOU: Parecia errado que <i>ela</i> pudesse andar por aí achando que merecia ser feliz.
+5534|MOM: Qual era o objetivo da sua história? Mostrar que a Nima era tão ruim quanto você?
+5535|YOU: Ela só era melhor em esconder. Se bem que não era tão difícil assim. Você só via o que queria ver.
+5536|MOM: Não tente jogar a culpa disso em mim. Se tem alguma coisa, é que eu já sabia que os amigos da natação eram má influência. Eu nos tirei de Vancouver por um motivo.
+5537|YOU: Mudar pra Goldenfield só piorou tudo! Ela só ficou mais violenta, mais cruel.
+5538|YOU: Você nem reparou quando a Nima chegou em casa com os nós dos dedos ralados e ensanguentados e hematomas nos braços. O resultado de ter atacado um garoto na escola.
+5539|YOU: A Nima não tinha um bom motivo pra socar ele, ele até era bem legal com ela. Ela só queria se sentir forte.
+5540|MOM: Cansei de ouvir sobre isso.
+5541|YOU: Foi por isso que ela-
+5542|YOU: -que <i>eu</i> fugi. Eu sabia o quanto isso ia te machucar.
+5543|YOU: Pela primeira vez na vida, era eu que estava no controle.
+5544|MOM: A bondade dela. O amor dela. A alegria dela. As memórias que compartilhamos. Ela era a filha perfeita.
+5545|MOM: Mas tudo isso é a parte fácil de ser a Nima. Qualquer um parece perfeito quando não há nada em jogo.
+5546|MOM: Não, o aspecto mais importante da Nima só aparecia quando as coisas ficavam difíceis pra ela. Responsabilidade.
+5547|MOM: É o que eu mais admirava nela. Como ela conseguia aceitar a realidade e lidar com as dificuldades.
+5548|MOM: Ao longo desses testes, eu vi como <i>você</i> reage às dificuldades, e não estou impressionada.
+5549|MOM: Sua imaturidade fez o rato sofrer à toa... Tudo que você conseguiu fazer foi desistir assim que as coisas não saíram do seu jeito.
+5550|MOM: Sempre que as coisas não saem do seu jeito, você não consegue evitar ser mesquinha e infantil.
+5551|MOM: E apesar de todos os meus esforços, você não consegue levar nenhum desses testes a sério.
+5552|MOM: Você simplesmente se recusa a assumir a responsabilidade ou pedir desculpas pelos seus erros.
+5553|MOM: Você nem sente muito pelo que me fez passar.
+5554|MOM: É quase como se você tivesse... regredido.
+5555|MOM: A Nima não era assim. Ela era uma menina tão atenciosa e compreensiva. Tão inteligente e tão madura pra idade dela.
+5556|MOM: Ela sempre fazia o que tinha que fazer, fosse cuidar da casa, fosse cuidar de mim.
+5557|YOU: Por que você está falando de mim como se eu nem estivesse aqui?
+5558|Te irrita ver ela agindo como se tivesse alguma noção de quem a Nima era, de quem você era naquela época. É realmente ridículo como ela conseguia ser tão alheia ao que estava literalmente na cara dela todo santo dia.
+5559|YOU: Ela era a adulta da casa, é? Eu não sou a Nima porque não fico te paparicando?
+5560|MOM: Não distorça minhas palavras. É claro que <i>eu</i> ainda era a mãe dela.
+5561|MOM: Era eu quem mantinha um teto sobre nossas cabeças e cuidava dela. Diferente de você, ela era madura o bastante pra aliviar o meu fardo.
+5562|YOU: Então ser madura é só esconder quem você é e cuidar dos outros até surtar? Entendi, posso ser igualzinha a ela.
+5563|MOM: Que diabos tem de errado com você? Você enlouqueceu de vez?
+5564|YOU: Sabe, a Nima não queria de verdade ser essa <i>cuidadora responsável </i>pra você. Não mesmo.
+5565|YOU: Mas vamos ser sinceras aqui, você não liga pra quem a Nima realmente era. Você não liga que ela amava arte, e coisas fofas, e natação.
+5566|YOU: Você ignorou tudo que aconteceu e que não encaixava na imagem da Nima que você queria ter.
+5567|YOU: Tipo o que aconteceu quando ela viu o personagem novo da série do Garoto Tomate. O reluzente Príncipe Romã na vitrine.
+5568|YOU: Ela queria tanto aquele brinquedo que surtou! A Nima sentou ali mesmo na rua e não queria sair, chorando que o Papai teria comprado pra ela.
+5569|MOM: Aquilo foi uma coisa isolada. Ela era mais nova na época. Ela não era assim o tempo todo.
+5570|YOU: E quer saber mais? A Nima fazia corpo mole nas atividades extracurriculares e no voluntariado sempre que podia. Lembra da escola de chinês?
+5571|MOM: Isso é ridículo. Ela era uma aluna excelente. A nota mais baixa que ela tirou foi um A-.
+5572|YOU: Se você tivesse se dado ao trabalho de olhar as tarefas dela, ia ver que tudo que ela fazia naquelas aulas era desenhar o Garoto Tomate nos cadernos e colocar o sono em dia.
+5573|MOM: Os professores dela nunca—
+5574|YOU: Eles não ligavam pro aprendizado dela. Só ligavam pro seu dinheiro, então mandavam todas as crianças pra casa com A.
+5575|YOU: Na vida real, ela sempre tinha que fazer o papel da menina madura, da filha perfeita pra você.
+5576|YOU: Ela tinha que empurrar tudo que ela realmente era, todas as coisas que ela amava de verdade, pro espaço de fantasia na mente dela.
+5577|YOU: Perto do fim, a Nima estava ficando bem boa em dividir a mente e o corpo em dois. Ela conseguia sonhar acordada fazendo quase qualquer coisa.
+5578|YOU: Lá pelo fim, ela mal se sentia uma pessoa de verdade.
+5579|YOU: Mas quando ela fugiu - não, quando eu fugi, foi como se eu finalmente tivesse me recomposto. Eu finalmente conseguia ver um futuro em que eu não odiava tudo na minha vida.
+5580|MOM: Para de falar dela. Para de falar como se você soubesse de alguma coisa!
+5581|YOU: As poucas horas em que eu fiquei livre foram as mais felizes que eu já senti. Pela primeira vez, eu não precisava imaginar a minha fuga.
+5582|MOM: A maturidade dela. A bondade dela. O amor dela. O sorriso feliz dela. Ela era a filha perfeita.
+5583|MOM: Mas a filhinha de qualquer um poderia ser uma filha perfeita. Sabe o que fazia a Nima ser minha?
+5584|YOU: Hã?
+5585|MOM: Eram as coisas que só ela lembraria. Eram as memórias dela que faziam dela única.
+5586|MOM: As dificuldades que enfrentamos juntas, as experiências e os objetos que ela guardava com carinho. A Nima não ia simplesmente esquecer tudo isso.
+5587|MOM: Mas você... é quase como se tivesse esquecido completamente quem a Nima deveria ser.
+5588|MOM: Você não pode simplesmente me manipular pra eu esquecer quem a Nima realmente era.
+5589|YOU: Você disse que eu tenho amnésia, não disse? Não é esse o objetivo desses testes? Me ajudar a lembrar?
+5590|MOM: Não, não, o objetivo desses testes é garantir que você é a Nima.
+5591|YOU: Do que você está falando? Só porque eu esqueci algumas coisas? Isso não quer dizer nada!
+5592|YOU: Eu vou melhorar, Mãe. Eu só... preciso de mais tempo.
+5593|Ela fecha os olhos e desvia o olhar de você.
+5594|MOM: Sempre tão boa em se fazer de inocente. Sabe, houve um tempo em que eu teria acreditado em você. Um tempo em que eu teria ignorado todos esses defeitos, dito que estava bom o bastante e seguido em frente.
+5595|MOM: Eu até deixei você subir uma vez. Que idiota. Eu estava tão animada por ter você de volta.
+5596|YOU: Eu não lembro disso...
+5597|MOM: Claro que não. Quer saber o que aconteceu?
+5598|Uma sensação terrível começa a subir dentro de você. Você impede que seu rosto se contorça numa careta.
+5599|MOM: Eu acordei na manhã seguinte com batidas na porta. Foi estranho, já que eu tinha me esforçado pra manter as visitas longe.
+5600|MOM: Era o nosso vizinho, ele estava transtornado. Tinha vindo me contar que o cachorro dele tinha sumido e queria saber se eu tinha visto.
+5601|MOM: Foi aí que começou a se infiltrar, esse pavor insuportável, nauseante.
+5602|MOM: Eu disse que não sabia de nada, o que não era mentira, mas eu mal estava enganando a mim mesma.
+5603|MOM: Só tive a confirmação quando dei um passo no quintal. Foi lá que encontrei o corpo. Mutilado, dilacerado... Eu nem conseguia distinguir o que aquilo tinha sido.
+5604|MOM: E lá estava você. De pé em cima dele, com sangue ainda pingando da boca.
+5605|MOM: Você me viu e... acenou.
+5606|Você queria mostrar pra sua mãe o que tinha conseguido pra ela.
+5607|A história dela provoca pontadas dolorosas de vergonha e nojo. Você agarra a cabeça e tenta não vomitar.
+5608|YOU: Eu tô te dizendo que eu não fiz isso. Aquela não era eu!
+5609|MOM: Ah, eu sei que não era você, isso seria impossível.
+5610|MOM: Aquela eu já matei.
+5611|Seu corpo congela.
+5612|YOU: ...O quê?
+5613|MOM: Não, você é algo novo. Mas eu aprendi a lição. Eu sei do que você é capaz.
+5614|YOU: Eu não vou machucar nada! Eu não quero fazer isso! Você tem que acreditar em mim!
+5615|O que faz de você, <i>você.</i>
+5616|Você se lembra de uma antiga campanha de utilidade pública, um clipe curto que você deve ter visto mil vezes.
+5617|Uma criança faz golpes de caratê na frente do oceano, outra é obcecada por insetos, uma terceira dança numa lavanderia.
+5618|Todas querem saber qual é a sua 'parada'. Assim como elas, você deve ter um interesse que usou como pedra fundamental da sua identidade.
+5619|Ninguém é bom em tudo, mas todo mundo é bom em alguma coisa.
+5620|Acho que ela não viu essa campanha...
+5621|Normalmente você guarda esses pensamentos pra si, mas a resposta parece tão óbvia.
+5622|YOU: A minha... aparência?
+5623|MOM: Vamos cavar um pouco mais fundo.
+5624|São os seus sentimentos que mais interessam a ela.
+5625|E você tem um monte deles pra escolher.
+5626|Diga-se de passagem: você só tem permissão pra sentir <i>metade</i> dessas emoções.
+5627|YOU: Ter medo de você?
+5628|MOM: Claro que não. Minha própria filha não tem nada a temer de mim.
+5629|MOM: Nenhum mal duradouro vai te acontecer aqui embaixo. Eu me certifiquei disso.
+5630|MOM: Dito isso, é bom que você entenda que eu estou falando sério.
+5631|MOM: Mas eu estou procurando algo mais específico.
+5632|Todas as suas memórias e associações são bem claras sobre isso.
+5633|YOU: Eu gosto de nadar!
+5634|MOM: Ah... Isso é bem superficial.
+5635|MOM: Claramente não importava tanto assim pra você, já que você saiu da equipe de natação.
+5636|YOU: Mas eu ainda gosto de nadar...
+5637|MOM: Disso eu não tenho dúvida, não. É bom fazer exercício.
+5638|MOM: Só não acho que você realmente se importava.
+5639|MOM: Você devia tentar se entender melhor do que simplesmente recitar seus interesses.
+5640|YOU: Ficar sozinha...
+5641|MOM: Acho esse drama muito deselegante.
+5642|MOM: Eu passei bastante tempo com você nos últimos dias.
+5643|YOU: Ser uma pessoa bem-sucedida como você?
+5644|MOM: Eu pensei nisso...
+5645|MOM: Eu admirava a garra da Nima de ser a melhor. Ela se entregava de corpo e alma a tudo que fazia. Se destacava nos esportes, ia muito bem nos estudos e cuidava de tantas tarefas em casa.
+5646|MOM: No fim, não é o que ela fazia, mas <i>por que</i> ela fazia.
+5647|MOM: Tem alguma ideia?
+5648|YOU: Cozinhar pra você?
+5649|MOM: Perto, mas não exatamente. Pergunte-se <i>por que</i> você cuidava de toda a comida e vai ter a resposta.
+5650|YOU: Te ajudar com a sua pesquisa.
+5651|Há algumas memórias de viagens que você fez com ela. Você encontrou amostras importantes pra pesquisa dela.
+5652|Atualmente, você também é uma amostra importante na pesquisa dela.
+5653|MOM: Eu tenho muita sorte de ter alguém com quem posso contar.
+5654|MOM: Minha filha é muito mais madura que uma menina comum de treze anos.
+5655|MOM: Podemos ser mais específicas?
+5656|YOU: Estar viva.
+5657|Ela franze profundamente a testa e inclina a cabeça para o lado.
+5658|MOM: Você estar viva é o mínimo, isso não faz de você a Nima.
+5659|MOM: Com certeza você tem se esforçado ao máximo, chegou até aqui.
+5660|MOM: Você não pensa nisso mais a fundo? Em quais são as facetas da sua identidade?
+5661|MOM: Eu te conheço bem, afinal, sou sua mãe. Mas a essa altura você já deve se conhecer.
+5662|MOM: Se você nunca tentou pensar nisso antes, por que não pensar comigo agora?
+5663|YOU: Ir pra cama na hora certa?
+5664|MOM: Ora, Nima, agora não é hora pra sarcasmo.
+5665|YOU: Limpar a sua bagunça.
+5666|Consertar a confusão que ela causou...
+5667|MOM: Não gostei desse tom.
+5668|MOM: Eu poderia usar essa resposta contra você, mas chegaremos lá...
+5669|MOM: Por que você não tenta responder de novo?
+5670|YOU: Ser como o Papai...
+5671|MOM: ...Para de agir como se ele fosse algum herói. Ele não está mais aqui. Ele não vai te salvar.
+5672|Você não sabe bem como responder. Você olha pra ela, horrorizada.
+5673|Não provoque ela.
+5674|Você relembra seus sonhos e pensa se há algo neles que possa usar.
+5675|Tentar se entender é uma coisa, mas eu me pergunto se vale a pena.
+5676|Está claro que não é isso que ela quer de você.
+5677|Talvez você conseguisse conversar com ela.
+5678|Você olha bem pra ela e acha mesmo que dá pra argumentar com ela?
+5679|YOU: Ficar no porão?
+5680|MOM: Já cansei de me repetir...
+5681|MOM: Essa é uma situação temporária, o problema em questão vai se resolver eventualmente, mas você vai precisar <i>confiar</i> em mim.
+5682|YOU: Não adianta... Eu nunca vou sair daqui.
+5683|MOM: Ora, ora... Eu odeio fatalismo quase tanto quanto odeio sarcasmo.
+5684|MOM: Tente de novo.
+5685|YOU: Cuidar de gente velha?
+5686|Você deixa a insinuação aberta o bastante pra incluir ela na categoria de gente velha.
+5687|MOM: Não seja engraçadinha.
+5688|YOU: Roubar coisas.
+5689|MOM: A Nima não era ladra.
+5690|YOU: Você não sabe nada sobre mim. Eu lembro, eu roubei a carteira da Pearl pra comprar uns sapatos com cara de idiota.
+5691|MOM: Que história interessante.
+5692|YOU: Ser perfeita.
+5693|MOM: É verdade, a Nima tinha muito do que se orgulhar.
+5694|MOM: Eu pensei em jeitos de testar isso, pra ter certeza de que você é exatamente como eu me lembro.
+5695|MOM: Mas pareceu redundante. Afinal, se você tivesse tudo de que precisa, obviamente teria o seu orgulho.
+5696|Você pensa no que o seu reflexo estava dizendo.
+5697|Você sente que ainda não é hora de uma decisão. O que ela está fazendo aqui é mais como um gato brincando com um rato antes de comê-lo.
+5698|Logo ela vai tirar a máscara.
+5699|Manter a cabeça no lugar. Manter o estado frágil de calma perpétua que está te sustentando.
+5700|Você tem medo do escuro, você percebe. Isso existe desde o começo, mas você não tinha como fugir da sensação, então só foi ignorando.
+5701|YOU: Ser normal.
+5702|MOM: Sim, mas o que eu quero é que você defina o que é normal.
+5703|YOU: Te perdoar.
+5704|Você olha pra ela com seriedade e ela devolve o olhar. Suas feições severas se desfazem um pouco.
+5705|Ela parece cansada.
+5706|MOM: Não...
+5707|MOM: Eu não quero o <i>seu</i> perdão.
+5708|YOU: Eu não sei.
+5709|MOM: Com certeza você consegue fazer melhor que isso.
+5710|MOM: O que a gente esteve fazendo esse tempo todo?
+5711|MOM: Você não se perguntou nem uma vez?
+5712|MOM: Não se perguntou por que está aqui?
+5713|MOM: Me diga. Qual é o objetivo disso?
+5714|YOU: Fazer arte?
+5715|MOM: Não estamos mais fazendo o teste de desenho.
+5716|YOU: Matar o Whiskers.
+5717|MOM: No geral, é importante priorizar a sua própria segurança em vez de um rato.
+5718|MOM: A Nima faria a coisa altruísta, tentaria salvar o rato... embora eu discorde...
+5719|MOM: Vamos chamar isso de dica, hein?
+5720|MOM: Bom dia, Nima. Hoje é o último dia de testes.
+5721|Sua mãe sorri com compaixão, há um leve brilho de esperança nos olhos dela. Mas ela não olha pra você.
+5722|MOM: Do jeito que as coisas terminaram ontem... Eu me sinto mal.
+5723|MOM: Pra ser sincera, você se saiu muito bem. Sua memória está voltando, você parece mais você mesma a cada dia.
+5724|MOM: Acho que um jeito de ver é que estamos começando a brigar como família de novo... Talvez seja um bom sinal.
+5725|Você ainda tem perguntas sem resposta. Uma parte de você se arrepende de não ter pressionado mais. De não saber o que dizer.
+5726|YOU: Hum... Desculpa.
+5727|Mas 'desculpa' só <i>parece</i> ser a coisa que você deveria dizer.
+5728|MOM: Eu também peço desculpas.
+5729|Ela mexe na bolsa e tira algo... estranho.
+5730|MOM: Aqui, pode ser meio extravagante, mas...
+5731|MOM: Bem, é a sua comida favorita. Duvido que isso fosse te impedir.
+5732|Você olha fundo para a carne.
+5733|Arrepios formam uma estrada de paralelepípedos subindo pelo seu braço.
+5734|Eles correm dos seus dedos até a nuca.
+5735|MOM: Nima? Você parece... perturbada?
+5736|YOU: Eu tô...
+5737|A faca dela reluzia na luz enquanto ela a segurava acima de você. Você se lembra do cantarolar nauseante dela. A canção de ninar que virou trilha sonora da sua autópsia.
+5738|MOM: Nima.
+5739|A cabeça dela se inclina para o lado. Ela espera uma resposta rápida.
+5740|YOU: Eu tô confusa... Isso é um teste?
+5741|MOM: É... vamos chamar de seu teste final.
+5742|MOM: Eu quero que você coma, Nima.
+5743|YOU: Por quê?
+5744|MOM: Que pergunta boba. Você ama Sashimi. Tem algo estranho nele?
+5745|Diga que não.
+5746|MOM: Não tem por que se segurar.
+5747|MOM: Vai em frente. Dá uma mordida.
+5748|Você pisca para afastar as alucinações.
+5749|Você conclui que não deve ter tido uma boa noite de sono ontem.
+5750|Você sabe quem você é. Você é Nima Lee, filha de Annabelle Lee.
+5751|YOU: Obrigada, Mãe!
+5752|Ela não te deu hashis, você é obrigada a comer com as mãos.
+5753|Você pega uma fatia de carne entre os dedos e a leva devagar até a boca.
+5754|Com cuidado, você arranca um pedaço da carne com os dentes da frente.
+5755|O suco da carne se acumula nas bordas da sua língua.
+5756|Você enfia o resto do peixe na boca.
+5757|Você coloca a mão sobre a boca para se obrigar a mastigar.
+5758|A carne se desfaz na sua língua. Como qualquer comida em que a Mãe põe a mão, o gosto é horrível.
+5759|Você sente o gosto dos caroços de tecido cicatricial. A carne em si está arruinada pelo medo, amarga, estranhamente ácida.
+5760|Você não aguenta deixar aquilo na boca, tapa o nariz e se obriga a engolir.
+5761|YOU: Bom... Mãe... Eu agradeço o gesto, mas não posso dizer que você melhorou...
+5762|Ela sorri sinceramente, com lágrimas se formando no canto dos olhos.
+5763|MOM: É... Você tem razão. Eu nem devia ter tentado.
+5764|Você ri junto com ela.
+5765|MOM: Tudo bem, Nima. Acabou. Os testes terminaram, você passou.
+5766|YOU: O quê, porque eu comi a sua comida? Era só isso que você queria esse tempo todo.
+5767|MOM: Para. Claro que não. Eu só...
+5768|MOM: Eu só queria ter certeza de que era você de verdade.
+5769|Sua mãe te puxa para um abraço caloroso e cheio de amor e, pela primeira vez, ela não estremece.
+5770|Ela chora enquanto te abraça.
+5771|YOU: Você tá me molhando de lágrima!
+5772|MOM: Azar o seu. Você vai ganhar um abraço.
+5773|Pegue sua raiva e guarde ela num pote. Vamos usá-la depois. Quando tivermos a chance de nos vingar.
+5774|Por enquanto... Você sabe quem deve ser.
+5775|Você engole o nojo e se obriga a sentir fome.
+5776|A carne se desfaz na sua língua. Como qualquer comida em que a Mãe põe a mão, o gosto é horrível.
+5777|YOU: Nossa... Uau.
+5778|YOU: Isso tá <i>muito</i> bom. Que peixe é esse?
+5779|MOM: Tudo bem, querida. Não precisa me poupar. Nem imagino o quão ruim deve estar.
+5780|Abrace ela de volta. Forte.
+5781|MOM: Que pena. Você vai ganhar um abraço.
+5782|Você sente o cheiro da carne, a sensação de familiaridade. Isso só pode significar uma coisa.
+5783|YOU: Mãe?! Esse é o James!?
+5784|Você se levanta da cadeira com raiva, batendo os punhos na mesa.
+5785|Em vez de demonstrar culpa ou vergonha, ela sorri.
+5786|YOU: Por que você faria isso!? Você é louca de verdade!
+5787|MOM: Ora... Por que você acha que isso é o James?
+5788|YOU: É... É ele, eu sei.
+5789|YOU: Eu sinto o cheiro no sangue dele, a familiaridade, o aquário e a comida do Papai.
+5790|YOU: Eu sinto o cheiro do medo dele também, a tortura da faca cortando a carne dele.
+5791|YOU: Você matou ele, não matou!?
+5792|MOM: Que reação muito estranha.
+5793|MOM: Não posso te culpar, a Nima ficaria horrorizada ao ver como o peixinho de estimação dela acabou... envolvido nesse teste.
+5794|MOM: Mas... como você poderia reconhecê-lo? Retalhado assim, só a carne no prato.
+5795|MOM: Você sente o cheiro de que é o James? Isso é ridículo.
+5796|MOM: E mesmo assim... Isso acontece toda vez.
+5797|MOM: É algum tipo de psicose.
+5798|MOM: Eu já conseguia ver nos seus olhos. O jeito como você ficou tensa.
+5799|MOM: Um teste cruel, sem dúvida, mas uma referência necessária pra ver o quanto você avançou.
+5800|YOU: Sou eu.
+5801|Você levanta a mão e a coloca ao lado do cadáver do peixe, ao lado do seu cadáver.
+5802|YOU: O peixe já está dentro de mim, mais um degrau no caminho que me trouxe até este momento, até este indivíduo.
+5803|YOU: A faca desliza pelo meu corpo, cutucando e remexendo até que cada milímetro de carne exposta seja revelado e analisado sob a luz.
+5804|YOU: E agora você tenta me dar eu mesma pra comer?
+5805|MOM: Que reação muito interessante, Nima.
+5806|YOU: Que tipo de teste é esse?
+5807|MOM: É uma coisa estranha que eu notei cedo. Você sempre teve uma reação negativa a esse peixe.
+5808|MOM: Compreensível, eu suponho. Mas... parece ativar algum tipo de psicose.
+5809|MOM: Virou um bom teste de referência. Um jeito de ver o quanto você avançou.
+5810|Talvez... você não esteja pronta pra seguir em frente depois do que aconteceu ontem à noite. Ela não te deu uma resposta satisfatória.
+5811|Você está tão perto. Não jogue tudo fora tentando cuspir na cara dela.
+5812|YOU: Mãe. O que você fez pra me curar?
+5813|MOM: Nima... Acho que a gente devia simplesmente deixar isso pra lá.
+5814|YOU: Eu só quero ouvir você dizer.
+5815|MOM: Por que você está pensando nisso?
+5816|Ela alterna o olhar entre você e o peixe. Ela estuda seus olhos em busca de qualquer pista que ilumine a hipótese dela.
+5817|YOU: Você fez alguma coisa comigo. Você praticamente admitiu ontem à noite.
+5818|YOU: Não que eu ache que algum dia estive quebrada.
+5819|MOM: Talvez eu tenha me enganado na minha análise. Achei que você estava indo bem.
+5820|YOU: Eu estaria <i>muito melhor</i> se você realmente tivesse tentado me curar.
+5821|YOU: Sabe, um quarto bem ensolarado, chá e conversas, um monte de objetos familiares e passeios regulares lá fora, no mundo.
+5822|MOM: Você ia adorar isso, né?
+5823|MOM: Eu sei que não devo confiar em você nem com a menor dose de liberdade.
+5824|YOU: Claro, porque eu estou <i>obstinada</i> em te enganar. Ia te matar agir como minha mãe só dessa vez?
+5825|MOM: Me diga você...
+5826|Ela olha para o lado e bufa.
+5827|MOM: Você vai comer o sashimi ou não?
+5828|YOU: Eu não vou mais fazer nada do que você manda.
+5829|Você encontrou o corpo do James Pond no bunker, mas faltavam partes dele. Você acabou de descobrir para onde foi a carne que faltava.
+5830|Você se lembra do som de alguém cantarolando. A sensação de queimadura gelada de uma faca escavando a sua carne.
+5831|Você não pode deixar ela saber...
+5832|As memórias são suas. Estão na sua cabeça. Pertencem a você. Você não sabe por quê, não quer saber por quê, prefere ignorar.
+5833|Você foi o James Pond... um dia. <I>Ela espera que você consuma a si mesma.
+5834|Você precisa superar isso. É a última salvaguarda, o teste feito pra garantir que você não se lembre.
+5835|Mas você <i>se lembra</i>.
+5836|Você está faminta. Não come nada há dias. A comida que ela te deu ontem à noite não chegou nem perto de te saciar.
+5837|Mesmo assim... você olha pra essa <i>coisa</i> no prato à sua frente e não consegue sentir fome.
+5838|Não existe mundo em que você coma isso porque quer.
+5839|YOU: Obrigada... essa é a minha comida favorita.
+5840|MOM: É, eu sei.
+5841|MOM: O que foi? Você não quer comer?
+5842|MOM: Imagino que você esteja se perguntando se pode confiar na minha comida, né?
+5843|YOU: Hehe... bom, sabe como é...
+5844|MOM: Bem, essa não é como as minhas outras comidas. Eu me esforcei muito pra garantir que tivesse <i>exatamente</i> o gosto que você espera.
+5845|MOM: Eu queria dar à minha filha preciosa uma recompensa por tudo que ela passou.
+5846|MOM: Você não vai me decepcionar, né?
+5847|YOU: Não... Mãe.
+5848|YOU: Eu... devo recusar?
+5849|MOM: Como assim, querida?
+5850|YOU: Quando você me deu o congee... você meio que esperava que eu não comesse... é a mesma coisa?
+5851|MOM: Não, querida.
+5852|MOM: Eu não quero que você entenda nada errado.
+5853|MOM: É <i>muito</i> importante que você coma isso. Nem que seja... só pra me dizer como ficou.
+5854|MOM: Eu me esforcei tanto pra fazer.
+5855|YOU: Foi você que fez?
+5856|MOM: Foi.
+5857|YOU: É seguro comer?
+5858|Sua mãe não responde. Ela continua te olhando com expectativa.
+5859|Por algum motivo, você começa a chorar. Você leva a mão ao rosto, pega uma lágrima que escorre pela bochecha e a chupa do dedo.
+5860|YOU: Eu não sei...
+5861|Você se pega imaginando como seria ser um peixe.
+5862|Só flutuar num aquário sem nada com que se preocupar além da próxima vez que receber ração dos céus.
+5863|A ocasional emissão de bolhas do castelo afundado no fundo do seu lar.
+5864|O lento sepultamento das algas subindo pelas paredes de vidro da sua prisão.
+5865|Você pode pastar nelas como uma vaquinha subaquática, mas elas não vão te sustentar para sempre.
+5866|... Ser peixe provavelmente deve ser uma droga.
+5867|O vazio no seu estômago cresceu. Você não podia gastar energia pra se mexer.
+5868|Você subiu a cabeça até a borda dura do mundo, sugou os tufos de algas que por acaso flutuavam perto da sua boca.
+5869|Uma lenta flutuação até o fundo.
+5870|Você olha para o pedaço no prato. Seu estômago revira. Sua boca se enche d'água. A baba se acumula nos cantos dos seus lábios.
+5871|Você gostaria de vomitar.
+5872|Seria bom se conhecer, né? Entender completamente o que ela fez com você.
+5873|Você sentia o gosto do tecido cicatricial derretendo na sua língua.
+5874|Uma memória volta de repente.
+5875|Você trapaceou pra ganhar a feira de ciências da escola. Se aproveitou do laboratório do seu pai e do estudo dele sobre os padrões das carpas koi.
+5876|As escamas tinham uma vermiculação. Olha, ainda dá pra ver na carne.
+5877|Mas ele ficou orgulhoso. Depois que você chegou em casa com o prêmio, ele fez um banquete pra você e te deu sua própria carpa koi pra criar como amiga.
+5878|É um sinal. Um sinal pra outros membros da espécie? Ela é que tem as teorias... Pra você, é simplesmente como as coisas são.
+5879|É por isso que você quer ser bióloga marinha como ele.
+5880|Sushi te lembra Vancouver.
+5881|Você lembra que às vezes o treinador levava a equipe de natação pra comer sushi, pra manter o moral alto.
+5882|Recompensa... Houve alguma recompensa nisso?
+5883|Ele sempre sugeria pizza, mas a criançada passava por cima dele e exigia sushi.
+5884|'Tá bom, suas lontras-marinhas', ele ria e concordava a contragosto.
+5885|Às vezes a luz se apagava, a temperatura na sua prisão caía, o instinto de fugir se dissipava.
+5886|Às vezes você e suas amigas também saíam. A Tiffany sempre insistia em sushi e chá de bolinha nas festas de aniversário dela.
+5887|O peixe é um eco num quarto escuro. Um nada garantido, e ainda assim a ilusão de uma sombra persiste. Você não está sozinha.
+5888|Mas você não pode estar em dois lugares ao mesmo tempo.
+5889|Muitas coisas são verdade e, ainda assim, não têm palavras humanas que as descrevam.
+5890|YOU: Tem certeza que você não tá brava por causa de ontem à noite?
+5891|MOM: Não, querida, como você pode pensar isso? Olha essa refeição que eu fiz pra você.
+5892|YOU: Eu fiquei pensando se... talvez eu fosse ser castigada pelo que aconteceu.
+5893|MOM: Você acha que isso é um castigo?
+5894|Seu olho treme.
+5895|YOU: Não... isso é uma recompensa.
+5896|MOM: Então por que você acharia que eu estava brava?
+5897|Você não sabe bem o que responder.
+5898|Isso é só um peixe. Não há motivo nenhum para você sentir qualquer familiaridade com essa refeição.
+5899|Você é o que você come.
+5900|Isso é só um ditado, não representa nenhuma semelhança real.
+5901|Mesmo assim... você continua a questionar.
+5902|É claro. Depois de tudo que você já passou.
+5903|Mais um teste.
+5904|Eles nunca vão parar. Toda vez que você comer. Toda vez que piscar.
+5905|Ela sempre vai te avaliar pelo padrão estabelecido pelo luto dela.
+5906|Não adianta resistir.
+5907|Você olha fundo para os filés de carne espalhados no prato à sua frente.
+5908|É desconfortável, como o espelho, como toda vez que você é obrigada a olhar para o próprio rosto.
+5909|Você percorre a biblioteca do seu cérebro procurando qualquer coisa positiva que isso possa evocar.
+5910|Sair pra jantar com seu pai? Uma ida levemente rebelde ao shopping com as amigas?
+5911|Não há nada.
+5912|Tudo que isso te faz pensar... é que você não é diferente.
+5913|Você é carne.
+5914|Você se pergunta como seria. Sentir a faca sob a sua carne.
+5915|Ela corta devagar, rasgando tendões finos como teia de aranha e desprendendo uma fatia delicada de carne. O corte é nobre, a parte gordurosa em volta da barriga.
+5916|Você comeria um pouquinho de si mesma, só pra ver como a carne se desfaz na língua.
+5917|Não há nada de errado em pensar isso, né? Todo mundo já pensou nisso pelo menos uma vez.
+5918|Qual é a diferença entre você e esse peixe?
+5919|Você comeria o cadáver de um ser humano?
+5920|Você comeria a si mesma?
+5921|Você se lembra de como seu sangue formiga enquanto o sono se espalha pelo seu corpo.
+5922|Ele se acumula nos seus dedos, se assenta nos seus ouvidos.
+5923|Frio e agradável.
+5924|Logo esse desconforto vai passar. Você vai pegar esse pedaço de carne, matar o ressentimento silencioso na sua alma e consumi-lo. Você vai se tornar como ela.
+5925|Você vai mastigar, vai sentir o gosto da forma e da textura, o trauma preservado na carne vai derreter na sua língua. Você vai se exaltar nessa agonia. Compartilhá-la uma última vez.
+5926|Então você vai engolir e fazer desse passado uma parte do seu presente.
+5927|Seu espírito vai dormir em paz.
+5928|Lá em Vancouver... Você fugiu de casa.
+5929|Foi na noite antes de você e a Mãe se mudarem. Todas as caixas estavam prontas, tudo estava pronto pra partir. Tudo, menos você.
+5930|Sua mãe estava trabalhando até tarde, tinha pedido pra você empacotar a cozinha... Você estava cansada.
+5931|Você meio que só parou. Saiu de casa e ficou vagando por aí. Passou pelas casas de pessoas com quem você andava quando criança. Algumas tinham se mudado havia muito tempo.
+5932|Então você acabou chegando à praia.
+5933|Você foi nadar uma última vez. Meio que só entrou na baía de shorts e ficou parada com a água na altura da barriga.
+5934|Estava frio, você sentiu vontade de simplesmente... continuar andando.
+5935|Um velho veio correndo até a margem. Ele te chamou pra voltar.
+5936|Ele disse 'o que você está fazendo? Isso é perigoso! Vai pegar um resfriado. Cadê a sua mãe?'
+5937|Você disse que ela não ligava pra você. Ficou com vergonha, aquilo estava virando um escândalo e tudo que você queria era ficar sozinha consigo mesma.
+5938|A vergonha te fez voltar pra margem. Só pro caso de os gritos dele chamarem mais atenção.
+5939|Você ficou sentada com ele por algumas horas. Nunca soube o nome dele, mas ele te contou todo feliz sobre os netos. Perguntou se vocês estudavam juntos. Perguntou quem você conhecia, procurou conhecidos em comum.
+5940|Você não conhecia nenhum dos parentes dele. Você percebeu o quanto era excluída.
+5941|Ele disse 'Sua mãe se importa, não existe pai ou mãe no mundo que não se importe com os filhos. Você devia ir pra casa e ser forte por ela, tá bom?'
+5942|Ele se ofereceu pra te acompanhar de volta, mas você recusou. Disse que estava se sentindo melhor e simplesmente saiu correndo.
+5943|A cura é o que te trouxe até aqui. Essa sensação é só o efeito colateral.
+5944|Você se pergunta se daria pra poupar uma dose pro seu pobre amigo aqui.
+5945|Aí não haveria mais necessidade de sofrer o luto ou sentir vergonha. Vocês poderiam simplesmente ficar todos juntos.
+5946|Em vez disso, a onda está prestes a colapsar. Os dois vetores vão se encontrar no gráfico e depois se afastar um do outro.
+5947|Você não foi feita pra ficar sozinha... Você foi feita pra isso.
+5948|Mantenha as linhas juntas.
+5949|Você e sua mãe costumavam assistir novelas médicas juntas quando ela chegava tarde da noite.
+5950|Era um pequeno ritual. Ela chegava lá pelas onze e dizia: 'Nima, o que você ainda está fazendo acordada?'
+5951|Você explicava que só queria ter certeza de que ela chegaria bem, e ela sorria e te perdoava: 'Tá bom... vamos ligar a TV então? Meu dia foi longo.'
+5952|A série era sempre a mesma.
+5953|'Se vamos salvar essa garota, vamos precisar fazer algo drástico.'
+5954|'Doutor, não! Não sabemos nada sobre os efeitos colaterais desse procedimento.'
+5955|'Para o inferno com os efeitos colaterais. Já passou nos testes em animais. Sou médico, faço esse trabalho pra <i>salvar</i> vidas, não pra debater ética.'
+5956|A enfermeira desmaia de paixão.
+5957|Às vezes sua mãe dividia um saco de doces e apontava os erros médicos.
+5958|Eram muitos.
+5959|Você se lembra de uma das suas criaturas oceânicas favoritas: o caranguejo-ermitão.
+5960|Pequenos titãs da reciclagem. Não só comem todo o lixo e os detritos que descem flutuando até o oceano.
+5961|Eles também vivem nas carcaças esqueléticas de invertebrados mortos.
+5962|Não deixam nada ser desperdiçado. Só rastejam pra dentro e fazem um novo lar pra si.
+5963|Até que, claro, ficam grandes demais pra ele.
+5964|Seria bom só boiar na superfície do oceano.
+5965|Deixar os peixinhos beliscarem a sua carne.
+5966|Você poderia estar lá com todos os outros.
+5967|Apodrecendo no lugar e olhando pro sol.
+5968|Você não pode recusar. Tem que comer.
+5969|Se você disser não, tudo vai começar de novo.
+5970|Você abre a boca, levemente escancarada como um peixe.
+5971|Controle-se. Você chegou tão longe.
+5972|Você considera as consequências do fracasso.
+5973|Você se imagina à beira de um rio furioso.
+5974|Você está de pé ao longo do dique. Houve uma tempestade, a enxurrada ameaça transbordar. Dá pra ver que a catástrofe está a apenas centímetros de distância.
+5975|Te deram uma colher e um balde. Te deram uma tarefa: usar a colher pra recolher a água.
+5976|Você vê corpos passando, levados pela correnteza. Se não tomar cuidado, vai cair e se juntar a eles.
+5977|Você se imagina andando lá fora.
+5978|De repente, chove. Nada demais, você está acostumada com chuva. Sinceramente, é refrescante.
+5979|Surpresa! Dois quilômetros cúbicos de lama te sepultam numa onda repentina.
+5980|Você se imagina no seu saco de dormir. Está ali há algum tempo. A temperatura agora está aconchegante, perfeita pra dormir.
+5981|De repente, você é erguida por uma mão enorme. Um gigante, uma criatura do folclore.
+5982|Você fica bem quieta enquanto ele te leva embora com cobiça, talvez você pareça preciosa pra ele.
+5983|Você sente o cheiro do sangue dele.
+5984|Logo, ele vai te levar para o seu novo lar.
+5985|Você olha para sua mãe de novo. Por um momento, ela perde toda a familiaridade.
+5986|Ela parece crescer de tamanho, você perde todas as palavras pra descrevê-la, não a vê como Mãe, nem como Annabelle, ela simplesmente... está ali.
+5987|Ela pode fazer o que quiser com você.
+5988|Uma imagem repentina percorre o seu cérebro.
+5989|Você quer enfiar o dedo na boca e morder.
+5990|Transformar o dedo num toco ensanguentado... e então.
+5991|Você quer colocar esse dedo na boca dela. Como se estivesse oferecendo uma mamadeira pra ela mamar.
+5992|Eca... por que você pensou isso? Que nojo.
+5993|Uma imagem de um desenho animado antigo vem à sua mente.
+5994|Aquele da sereia que queria ser humana.
+5995|Ela tinha um amigo trilobita engraçado. Qual era o nome dele?
+5996|Ela enfrentou a Bruxa Anomalocaris no final.
+5997|Eles cantavam músicas e tudo.
+5998|O filme inteiro passa na sua cabeça e você balança um pouco no ritmo de uma música que meio que simplesmente vem até você.
+5999|YOU: Desculpa... música chiclete.

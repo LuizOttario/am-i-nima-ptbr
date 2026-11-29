@@ -318,7 +318,7 @@
 317|"Eu não entendo."
 318|Amigo imaginário.
 319|Médico amigo?
-320|Nima aniN
+320|Nima amiN
 321|Tá todo mundo aqui.
 322|Olhar nos olhos dela.
 323|"Eu não lembro."
