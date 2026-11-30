@@ -279,7 +279,7 @@
 7278|Você tem a sombra de uma memória. Você se lembra de sentir a terra tremer e depois ser envolvida por uma onda de lama.
 7279|O lodo te soterrou na hora; suas perninhas não eram fortes o bastante para cavar a saída.
 7280|Foi assim que você acabou sepultada daquele jeito. A terra levou 500 milhões de anos para te devolver.
-7281|Uma ideia te domina de repente. Você está debaixo da terra agora. Se houvesse outro terremoto agora mesmo... você ficaria lacrada de novo por mais um milênio
+7281|Uma ideia te domina de repente. Você está debaixo da terra agora. Se houvesse outro terremoto agora mesmo... você ficaria lacrada de novo por mais um milênio.
 7282|Você estremece. É melhor terminar isso rápido e encontrar um lugar seguro.
 7283|YOU: Você sabia que eu era sensível ao calor, e usou aquela caldeira pra me castigar.
 7284|Você vai até o caderno dela e o abre em uma das páginas.

@@ -45,6 +45,7 @@ Verifique a integridade dos arquivos na Steam. Depois apague a pasta `BepInEx` e
 - `escolhas.txt` — pensamentos que você arrasta para falar (`ID|texto`).
 - `AmINima_ptBR.txt` — `Original=Tradução` para palavras e interface.
 - `AmINima_resizer.txt` — encolhe a fonte das caixas onde o texto em PT não cabe.
+- `completo/origem.json` — hash do texto em inglês de cada fala/escolha traduzida, para casar a tradução com versões novas do jogo.
 
 `fonte.py` desenha as letras acentuadas (ã, é, ç…) nas fontes do jogo que não têm acentos: a "Nima" (texto da mente, traço de pincel; fica no pacote de fontes do Addressables, cujo CRC é zerado no catálogo) e a pixelada NotJamScrawl9, no mesmo estilo das outras letras.
 
@@ -52,7 +53,7 @@ Verifique a integridade dos arquivos na Steam. Depois apague a pasta `BepInEx` e
 
 `patch.py` confere se a tradução bate com a versão do jogo e aplica.
 
-**Quando o jogo atualiza, a Steam troca os arquivos e o jogo volta para o inglês.** No Linux, rode `./install.sh` de novo; ele percebe a atualização sozinho. No Windows, apague os arquivos `.orig` (`Am I Nima_Data/data.unity3d.orig`, `StreamingAssets/aa/catalog.json.orig` e o `.bundle.orig` em `StreamingAssets/aa/StandaloneWindows64`), porque são da versão antiga, e rode a instalação de novo. Se o `patch.py` reclamar que a quantidade de falas mudou, a tradução precisa ser atualizada para a nova versão.
+**Quando o jogo atualiza, a Steam troca os arquivos e o jogo voltaria para o inglês.** No Linux, o `install.sh` deixa um serviço do systemd (`am-i-nima-ptbr-*.path`) que percebe a atualização e reaplica a tradução sozinho, com um aviso na área de trabalho. Falas que não mudaram continuam traduzidas; só as novas ou alteradas ficam em inglês, listadas em `Am I Nima_Data/ptbr_faltando.txt`. No Windows, apague os arquivos `.orig` (`Am I Nima_Data/data.unity3d.orig`, `StreamingAssets/aa/catalog.json.orig` e o `.bundle.orig` em `StreamingAssets/aa/StandaloneWindows64`), porque são da versão antiga, e rode a instalação de novo. Se o `patch.py` reclamar que a quantidade de falas mudou, a tradução precisa ser atualizada para a nova versão.
 
 Achou algo em inglês ou um erro? Abra uma issue.
 Am I Nima é © HO! Games. Projeto de fã, sem afiliação.

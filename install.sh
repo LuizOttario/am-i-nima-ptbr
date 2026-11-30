@@ -16,16 +16,7 @@ XUNITY=https://github.com/bbepis/XUnity.AutoTranslator/releases/download/v5.6.3.
 command -v uv >/dev/null || { echo "Precisa do uv: https://docs.astral.sh/uv/"; exit 1; }
 
 echo "== Falas (data.unity3d)"
-# Arquivo mais novo que a última instalação = a Steam atualizou o jogo; o .orig é da versão velha.
-MARCA="$DATA/.ptbr_instalado"
-AA="$DATA/StreamingAssets/aa"
-for f in "$DATA/data.unity3d" "$AA/catalog.json" "$AA/StandaloneWindows64/localization-assets-english(en)_assets_all.bundle"; do
-  if [ -f "$MARCA" ] && [ -f "$f.orig" ] && [ "$f" -nt "$MARCA" ]; then echo "atualizado pela Steam: $(basename "$f")"; rm -f "$f.orig"; fi
-done
-[ -f "$DATA/data.unity3d.orig" ] || cp "$DATA/data.unity3d" "$DATA/data.unity3d.orig"
-uv run -q --with UnityPy --with numpy --with TypeTreeGeneratorAPI --with fonttools python "$HERE/patch.py" "$DATA/data.unity3d.orig" "$DATA/data.unity3d.tmp" "$PASTA"
-mv "$DATA/data.unity3d.tmp" "$DATA/data.unity3d"
-touch "$MARCA"
+"$HERE/aplicar.sh" "$GAME"
 
 echo "== BepInEx + XUnity.AutoTranslator"
 TMP="$(mktemp -d)"; trap 'rm -rf "$TMP"' EXIT
@@ -64,5 +55,26 @@ EOF
 else
   echo "Prefixo do Proton não existe ainda: abra o jogo uma vez e rode de novo,"
   echo "ou use nas opções de inicialização da Steam: WINEDLLOVERRIDES=\"winhttp=n,b\" %command%"
+fi
+echo "== Reaplicar sozinho quando a Steam atualizar o jogo"
+if command -v systemctl >/dev/null && systemctl --user show-environment >/dev/null 2>&1; then
+  # cópia fixa da tradução (esta pasta pode ser apagada depois)
+  DEST="${XDG_DATA_HOME:-$HOME/.local/share}/am-i-nima-ptbr"
+  mkdir -p "$DEST"; rm -rf "$DEST/$PASTA"
+  cp -r "$HERE/patch.py" "$HERE/fonte.py" "$HERE/aplicar.sh" "$HERE/$PASTA" "$DEST/"
+  U="${XDG_CONFIG_HOME:-$HOME/.config}/systemd/user"; NOME="am-i-nima-ptbr-$APPID"
+  mkdir -p "$U"
+  { echo "[Unit]"; echo "Description=Am I Nima PT-BR: reaplica a tradução depois de atualizações"
+    echo "[Path]"
+    for f in "$DATA/data.unity3d" "$DATA/StreamingAssets/aa/catalog.json"; do echo "PathChanged=$f"; done
+    echo "[Install]"; echo "WantedBy=default.target"; } > "$U/$NOME.path"
+  { echo "[Unit]"; echo "Description=Am I Nima PT-BR: reaplica a tradução"
+    echo "[Service]"; echo "Type=oneshot"; echo "Environment=UV=$(command -v uv)"
+    printf 'ExecStart=/bin/bash "%s/aplicar.sh" "%s" --auto\n' "$DEST" "$GAME"; } > "$U/$NOME.service"
+  systemctl --user daemon-reload
+  systemctl --user enable --now "$NOME.path" >/dev/null 2>&1
+  echo "ok ($NOME.path)"
+else
+  echo "systemd não disponível: depois de cada atualização do jogo, rode ./install.sh de novo"
 fi
 echo "Pronto!"

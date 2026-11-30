@@ -164,7 +164,7 @@
 2663|MOM: Você estava com raiva por causa da mudança. Eu sabia disso, mas não percebi até onde você iria só pra <i>me provocar...</i>
 2664|MOM: Você trouxe aquela mulher pra nossa casa...
 2665|MOM: Tá bom... Eu estava focada na minha pesquisa. Mas... Eu te criei bem, você é muito autossuficiente.
-2666|Mesmo assim... Eu sei que ela estava procurando uma desculpa. Ela queria envolver a polícia.
+2666|MOM: Mesmo assim... Eu sei que ela estava procurando uma desculpa. Ela queria envolver a polícia.
 2667|MOM: Você ia entregar pra ela. Você <i>queria</i> entregar pra ela.
 2668|YOU: Não... Eu...
 2669|Você vasculha suas memórias fragmentadas atrás de qualquer prova que possa usar pra se defender, mas não encontra nada.

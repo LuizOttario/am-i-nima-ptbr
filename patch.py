@@ -4,7 +4,7 @@ Uso: python patch.py <data.unity3d original> <saida.unity3d> [pasta]
   pasta: "traducao" (demo, padrão) ou "completo" (jogo completo)
 Requer: pip install UnityPy (jogo completo: também numpy TypeTreeGeneratorAPI fonttools)
 """
-import glob, json, os, re, sys
+import glob, hashlib, json, os, re, sys
 import UnityPy
 
 INK_ASSETS = ("AmINimaAlvin", "Obsession")  # ordem define os IDs de falas/*.txt (o jogo completo só tem o 1º)
@@ -63,6 +63,20 @@ def load_pt(pasta, *sub):
     return d
 
 
+def hash_en(s):
+    return hashlib.sha1(s.encode("utf-8")).hexdigest()[:16]
+
+
+def traduzir(textos, por_hash):
+    """{inglês: português} para os textos do jogo; o que não tem tradução (ou mudou as tags) fica igual."""
+    m, novos = {}, []
+    for s in textos:
+        t = por_hash.get(hash_en(s))
+        if t is None or TAG.findall(s) != TAG.findall(t): t = s; novos.append(s)
+        m[s] = t
+    return m, novos
+
+
 def main(src, out, pasta="traducao"):
     pt, ptc = load_pt(pasta, "falas", "*.txt"), load_pt(pasta, "escolhas.txt")
     env = UnityPy.load(src)
@@ -82,13 +96,26 @@ def main(src, out, pasta="traducao"):
         walk(trees[name]["root"], lambda s: (en.append(s) if s not in en else None) or s)
         choices(trees[name]["root"], lambda s: (enc.append(s) if s not in enc else None) or s)
 
-    # Confere se a tradução bate com esta versão do jogo antes de escrever qualquer coisa.
-    assert len(en) == len(pt), f"jogo tem {len(en)} falas, tradução tem {len(pt)} (versão diferente do jogo?)"
-    for i, s in enumerate(en):
-        assert TAG.findall(s) == TAG.findall(pt[i]), f"tags diferentes na fala {i}: {s!r}"
-    assert len(enc) == len(ptc), f"jogo tem {len(enc)} escolhas, tradução tem {len(ptc)}"
-    m = {s: pt[i] for i, s in enumerate(en)}
-    mc = {s: ptc[i] for i, s in enumerate(enc)}
+    origem = os.path.join(os.path.dirname(os.path.abspath(__file__)), pasta, "origem.json")
+    if os.path.exists(origem):
+        # Casa cada fala pelo hash do texto em inglês da versão traduzida: depois de uma atualização do
+        # jogo, o que não mudou continua traduzido e só o que é novo/alterado fica em inglês.
+        o = json.load(open(origem))
+        m, novas = traduzir(en, dict(zip(o["falas"], (pt[i] for i in range(len(pt))))))
+        mc, novasc = traduzir(enc, dict(zip(o["escolhas"], (ptc[i] for i in range(len(ptc))))))
+        faltando = os.path.join(os.path.dirname(os.path.abspath(out)), "ptbr_faltando.txt")
+        if novas or novasc:
+            open(faltando, "w", encoding="utf-8").write("".join(f"fala|{s}\n" for s in novas) + "".join(f"escolha|{s}\n" for s in novasc))
+            print(f"AVISO: {len(novas)} falas e {len(novasc)} escolhas novas ou alteradas ficaram em inglês (lista em {faltando})")
+        elif os.path.exists(faltando): os.remove(faltando)
+    else:
+        # Confere se a tradução bate com esta versão do jogo antes de escrever qualquer coisa.
+        assert len(en) == len(pt), f"jogo tem {len(en)} falas, tradução tem {len(pt)} (versão diferente do jogo?)"
+        for i, s in enumerate(en):
+            assert TAG.findall(s) == TAG.findall(pt[i]), f"tags diferentes na fala {i}: {s!r}"
+        assert len(enc) == len(ptc), f"jogo tem {len(enc)} escolhas, tradução tem {len(ptc)}"
+        m = {s: pt[i] for i, s in enumerate(en)}
+        mc = {s: ptc[i] for i, s in enumerate(enc)}
 
     for name in names:
         trees[name]["root"] = choices(walk(trees[name]["root"], m.__getitem__), mc.__getitem__)
@@ -102,7 +129,7 @@ def main(src, out, pasta="traducao"):
         fonte.aplicar_nima(env)  # cópia no data.unity3d (antes da troca de fonte por idioma)
         print(f"fonte Nima (pacote de fontes): {fonte.aplicar_addressables(os.path.dirname(os.path.abspath(src)))} letras desenhadas")
     open(out, "wb").write(env.file.save(packer="lz4"))
-    print(f"ok: {len(en)} falas e {len(enc)} escolhas traduzidas -> {out}")
+    print(f"ok: {len(en)} falas e {len(enc)} escolhas -> {out}")
 
 
 if __name__ == "__main__":
