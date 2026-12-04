@@ -58,9 +58,29 @@ public class BuscaPtBr : BaseUnityPlugin
 
     bool avisou;
 
+    // Histórico de diálogo: a coluna de quem fala mostra a chave ("MOM") direto, sem passar pela tabela.
+    UnityEngine.Transform historico;
+    void Historico()
+    {
+        if (historico == null)
+        {
+            if (UnityEngine.Time.frameCount % 30 != 0) return;  // Find é caro; procura só de vez em quando
+            var go = UnityEngine.GameObject.Find("Conversation History Menu Canvas");
+            if (go == null) return;
+            historico = go.transform;
+        }
+        if (!historico.gameObject.activeInHierarchy) return;
+        foreach (var t in historico.GetComponentsInChildren<TMPro.TMP_Text>())
+        {
+            string pt;
+            if (t.name == "Speaker" && Falantes.TryGetValue(t.text, out pt)) t.text = pt;
+        }
+    }
+
     void Update()
     {
         if (!avisou) { avisou = true; Logger.LogInfo("Update ativo"); }
+        Historico();
         if (!LocalizationSettings.InitializationOperation.IsDone) return;
         var loc = LocalizationSettings.SelectedLocale;
         if (loc == null || !loc.Identifier.Code.StartsWith("en")) return;
